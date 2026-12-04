@@ -12,7 +12,7 @@ AI can write a `debounce` in a second, but it writes a slightly different one ev
 
 - ✅ **Verified**: typed TypeScript with unit tests that run in CI
 - 📦 **One-command install** through the [shadcn registry](https://ui.shadcn.com/docs/registry): the code is copied into your project, no dependency added
-- 🤖 **AI-readable** through [`llms.txt`](https://quicksnip-rho.vercel.app/llms.txt) and a static JSON API
+- 🤖 **AI-readable** through [`llms.txt`](https://quicksnip-web.vercel.app/llms.txt) and a static JSON API
 - 🌍 **Many languages** for the same snippet: TypeScript, Python, Java, C++, Rust, Ruby, CSS and more
 
 ## Use it
@@ -26,7 +26,7 @@ npx shadcn@latest add https://www.quicksnip.app/r/debounce.json
 import { debounce } from "@/lib/debounce";
 ```
 
-Or browse and copy on [quicksnip.app/snippets](https://quicksnip-rho.vercel.app/snippets). For AI agents, see the [For AI agents guide](https://quicksnip-rho.vercel.app/guide/for-ai-agents).
+Or browse and copy on [quicksnip.app/snippets](https://quicksnip-web.vercel.app/snippets). For AI agents, see the [For AI agents guide](https://quicksnip-web.vercel.app/guide/for-ai-agents).
 
 ## Repository layout
 
