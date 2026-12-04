@@ -41,6 +41,15 @@ export const LANGUAGES: Record<string, string> = {
   scss: "SCSS",
   html: "HTML",
   regex: "Regex",
+  yml: "YAML",
+  toml: "TOML",
+  go: "Go",
+  php: "PHP",
+  sql: "SQL",
+  kt: "Kotlin",
+  swift: "Swift",
+  dart: "Dart",
+  lua: "Lua",
 };
 const INSTALLABLE = ["ts", "tsx", "js", "jsx"];
 

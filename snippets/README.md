@@ -7,7 +7,7 @@ One folder per snippet: `snippets/<category>/<name>/`.
 ├── meta.json        # required
 ├── <name>.ts        # TypeScript implementation
 ├── <name>.test.ts   # Vitest tests → ✓ verified (requires <name>.ts)
-└── <name>.<ext>     # any other language: js, jsx, tsx, py, java, cs, cpp, c, rs, rb, hs, sh, css, scss, html, regex
+└── <name>.<ext>     # any other language: js, jsx, tsx, py, java, cs, cpp, c, rs, rb, hs, sh, css, scss, html, regex, yml, toml, go, php, sql, kt, swift, dart, lua
 ```
 
 ## meta.json

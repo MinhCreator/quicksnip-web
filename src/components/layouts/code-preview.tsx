@@ -7,23 +7,30 @@ import c from "react-syntax-highlighter/dist/esm/languages/prism/c";
 import cpp from "react-syntax-highlighter/dist/esm/languages/prism/cpp";
 import csharp from "react-syntax-highlighter/dist/esm/languages/prism/csharp";
 import css from "react-syntax-highlighter/dist/esm/languages/prism/css";
+import dart from "react-syntax-highlighter/dist/esm/languages/prism/dart";
+import go from "react-syntax-highlighter/dist/esm/languages/prism/go";
 import haskell from "react-syntax-highlighter/dist/esm/languages/prism/haskell";
 import java from "react-syntax-highlighter/dist/esm/languages/prism/java";
 import javascript from "react-syntax-highlighter/dist/esm/languages/prism/javascript";
 import jsx from "react-syntax-highlighter/dist/esm/languages/prism/jsx";
+import kotlin from "react-syntax-highlighter/dist/esm/languages/prism/kotlin";
+import lua from "react-syntax-highlighter/dist/esm/languages/prism/lua";
 import markdown from "react-syntax-highlighter/dist/esm/languages/prism/markdown";
 import markup from "react-syntax-highlighter/dist/esm/languages/prism/markup";
+import php from "react-syntax-highlighter/dist/esm/languages/prism/php";
 import python from "react-syntax-highlighter/dist/esm/languages/prism/python";
 import regex from "react-syntax-highlighter/dist/esm/languages/prism/regex";
 import ruby from "react-syntax-highlighter/dist/esm/languages/prism/ruby";
 import rust from "react-syntax-highlighter/dist/esm/languages/prism/rust";
 import scss from "react-syntax-highlighter/dist/esm/languages/prism/scss";
+import sql from "react-syntax-highlighter/dist/esm/languages/prism/sql";
+import swift from "react-syntax-highlighter/dist/esm/languages/prism/swift";
 import tsx from "react-syntax-highlighter/dist/esm/languages/prism/tsx";
 import typescript from "react-syntax-highlighter/dist/esm/languages/prism/typescript";
 
 const PRISM_GRAMMARS = {
-  bash, c, cpp, csharp, css, haskell, java, javascript, jsx, markdown,
-  markup, python, regex, ruby, rust, scss, tsx, typescript,
+  bash, c, cpp, csharp, css, dart, go, haskell, java, javascript, jsx, kotlin, lua, markdown,
+  markup, php, python, regex, ruby, rust, scss, sql, swift, tsx, typescript,
 };
 for (const [name, grammar] of Object.entries(PRISM_GRAMMARS)) SyntaxHighlighter.registerLanguage(name, grammar);
 

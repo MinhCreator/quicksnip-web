@@ -1,0 +1,23 @@
+{
+  "title": "Python pyproject.toml Template",
+  "description": "A modern Python project configuration with dependencies, Hatchling builds, Ruff, mypy, pytest, and coverage settings.",
+  "tags": [
+    "packaging",
+    "configuration",
+    "build",
+    "tooling"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "httpx",
+    "pydantic",
+    "click",
+    "pytest",
+    "pytest-cov",
+    "mypy",
+    "ruff",
+    "hatchling"
+  ]
+}
