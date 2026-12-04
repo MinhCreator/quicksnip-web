@@ -12,7 +12,7 @@ AI can write a `debounce` in a second, but it writes a slightly different one ev
 
 - ✅ **Verified**: typed TypeScript with unit tests that run in CI
 - 📦 **One-command install** through the [shadcn registry](https://ui.shadcn.com/docs/registry): the code is copied into your project, no dependency added
-- 🤖 **AI-readable** through [`llms.txt`](https://www.quicksnip.app/llms.txt) and a static JSON API
+- 🤖 **AI-readable** through [`llms.txt`](https://quicksnip-rho.vercel.app/llms.txt) and a static JSON API
 - 🌍 **Many languages** for the same snippet: TypeScript, Python, Java, C++, Rust, Ruby, CSS and more
 
 ## Use it
@@ -26,7 +26,7 @@ npx shadcn@latest add https://www.quicksnip.app/r/debounce.json
 import { debounce } from "@/lib/debounce";
 ```
 
-Or browse and copy on [quicksnip.app/snippets](https://www.quicksnip.app/snippets). For AI agents, see the [For AI agents guide](https://www.quicksnip.app/guide/for-ai-agents).
+Or browse and copy on [quicksnip.app/snippets](https://quicksnip-rho.vercel.app/snippets). For AI agents, see the [For AI agents guide](https://quicksnip-rho.vercel.app/guide/for-ai-agents).
 
 ## Repository layout
 
@@ -52,7 +52,7 @@ Verifying an existing snippet (adding TypeScript and tests) is the most valuable
 
 - ⚡️ [**Raycast Extension**](https://www.raycast.com/anders_morille/quicksnip) by [@lille-morille](https://github.com/lille-morille)
 
-Building something on QuickSnip? Please link back to this repository and [tell us about it](https://github.com/quicksnip-dev/quicksnip/discussions).
+Building something on QuickSnip? Please link back to this repository and [tell us about it](https://github.com/MinhCreator/quicksnip-web/discussions).
 
 ## History
 
