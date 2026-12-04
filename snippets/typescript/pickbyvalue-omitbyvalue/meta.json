@@ -1,0 +1,14 @@
+{
+  "title": "PickByValue + OmitByValue",
+  "description": "PickByValue + OmitByValue code example for mapped types.",
+  "tags": [
+    "mapped",
+    "types",
+    "pickbyvalue",
+    "omitbyvalue"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

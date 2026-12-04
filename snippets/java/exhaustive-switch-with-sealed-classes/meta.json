@@ -1,0 +1,14 @@
+{
+  "title": "Exhaustive Switch with Sealed Classes",
+  "description": "Exhaustive Switch with Sealed Classes code example for sealed classes.",
+  "tags": [
+    "sealed",
+    "classes",
+    "exhaustive",
+    "switch"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Poll until condition",
+  "description": "Poll until condition code example for async / promise patterns.",
+  "tags": [
+    "async",
+    "promise",
+    "poll",
+    "until",
+    "condition"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

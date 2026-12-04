@@ -1,0 +1,15 @@
+{
+  "title": "Remove query param",
+  "description": "Remove query param code example for url & query string.",
+  "tags": [
+    "url",
+    "query",
+    "string",
+    "remove",
+    "param"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

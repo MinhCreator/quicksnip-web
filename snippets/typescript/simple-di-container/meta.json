@@ -1,0 +1,15 @@
+{
+  "title": "Simple DI container",
+  "description": "Simple DI container code example for dependency injection.",
+  "tags": [
+    "dependency",
+    "injection",
+    "simple",
+    "di",
+    "container"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

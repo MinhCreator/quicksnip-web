@@ -1,0 +1,14 @@
+{
+  "title": "useTransition",
+  "description": "useTransition code example for usetransition.",
+  "tags": [
+    "react",
+    "usetransition"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

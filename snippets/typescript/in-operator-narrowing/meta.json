@@ -1,0 +1,14 @@
+{
+  "title": "in operator narrowing",
+  "description": "in operator narrowing code example for type guards & narrowing.",
+  "tags": [
+    "type",
+    "guards",
+    "narrowing",
+    "operator"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

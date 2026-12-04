@@ -1,0 +1,14 @@
+{
+  "title": "Pick keys",
+  "description": "Pick keys code example for object utilities.",
+  "tags": [
+    "object",
+    "utilities",
+    "pick",
+    "keys"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

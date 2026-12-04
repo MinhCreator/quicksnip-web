@@ -1,0 +1,17 @@
+{
+  "title": "Stable Callback with useCallback",
+  "description": "Stable Callback with useCallback code example for usememo & usecallback.",
+  "tags": [
+    "react",
+    "usememo",
+    "usecallback",
+    "stable",
+    "callback"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Atomic Variables",
+  "description": "Atomic Variables code example for concurrency & threading.",
+  "tags": [
+    "concurrency",
+    "threading",
+    "atomic",
+    "variables"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

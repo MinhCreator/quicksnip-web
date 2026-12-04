@@ -1,0 +1,13 @@
+{
+  "title": "TypedDict",
+  "description": "TypedDict code example for type hints.",
+  "tags": [
+    "type",
+    "hints",
+    "typeddict"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

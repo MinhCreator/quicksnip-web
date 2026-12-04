@@ -1,0 +1,17 @@
+{
+  "title": "Config with Zod validation",
+  "description": "Config with Zod validation code example for configuration & environment.",
+  "tags": [
+    "configuration",
+    "environment",
+    "config",
+    "zod",
+    "validation"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "zod"
+  ]
+}

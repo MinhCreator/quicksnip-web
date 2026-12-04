@@ -1,0 +1,15 @@
+{
+  "title": "Debounced Search",
+  "description": "Debounced Search code example for debounced search.",
+  "tags": [
+    "react",
+    "debounced",
+    "search"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

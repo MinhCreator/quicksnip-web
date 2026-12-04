@@ -1,0 +1,12 @@
+{
+  "title": "ConcurrentExecutor",
+  "description": "ConcurrentExecutor code example for async patterns.",
+  "tags": [
+    "async",
+    "concurrentexecutor"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

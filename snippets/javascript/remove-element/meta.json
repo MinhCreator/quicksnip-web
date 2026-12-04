@@ -1,0 +1,14 @@
+{
+  "title": "Remove element",
+  "description": "Remove element code example for dom manipulation.",
+  "tags": [
+    "dom",
+    "manipulation",
+    "remove",
+    "element"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,13 @@
+{
+  "title": "State và useState",
+  "description": "Nếu state mới phụ thuộc vào state trước đó, để đảm bảo update đã hoàn tất, chúng ta có thể dùng một function trong setter function đưa ra chính xác state trước đó.",
+  "tags": [
+    "react",
+    "state",
+    "usestate"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

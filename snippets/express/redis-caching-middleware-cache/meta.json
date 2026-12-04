@@ -1,0 +1,17 @@
+{
+  "title": "Redis Caching Middleware — Cache",
+  "description": "Redis Caching Middleware — Cache code example for redis caching middleware.",
+  "tags": [
+    "express",
+    "redis",
+    "caching",
+    "middleware",
+    "cache"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "redis"
+  ]
+}

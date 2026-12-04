@@ -1,0 +1,14 @@
+{
+  "title": "Event Bus Pattern",
+  "description": "Event Bus Pattern code example for oop — observer pattern.",
+  "tags": [
+    "oop",
+    "observer",
+    "event",
+    "bus"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

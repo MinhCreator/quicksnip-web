@@ -1,0 +1,13 @@
+{
+  "title": "Synchronization",
+  "description": "Synchronization code example for concurrency & threading.",
+  "tags": [
+    "concurrency",
+    "threading",
+    "synchronization"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

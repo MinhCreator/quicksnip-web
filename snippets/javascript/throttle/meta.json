@@ -1,0 +1,13 @@
+{
+  "title": "Throttle",
+  "description": "Throttle code example for function utilities.",
+  "tags": [
+    "function",
+    "utilities",
+    "throttle"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

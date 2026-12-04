@@ -1,0 +1,13 @@
+{
+  "title": "Async pool",
+  "description": "Async pool code example for async / promise patterns.",
+  "tags": [
+    "async",
+    "promise",
+    "pool"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

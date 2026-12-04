@@ -1,0 +1,15 @@
+{
+  "title": "Get all siblings",
+  "description": "Get all siblings code example for dom manipulation.",
+  "tags": [
+    "dom",
+    "manipulation",
+    "get",
+    "all",
+    "siblings"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

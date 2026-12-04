@@ -1,0 +1,13 @@
+{
+  "title": "Observer with PropertyChangeSupport",
+  "description": "Observer with PropertyChangeSupport code example for oop — observer pattern.",
+  "tags": [
+    "oop",
+    "observer",
+    "propertychangesupport"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

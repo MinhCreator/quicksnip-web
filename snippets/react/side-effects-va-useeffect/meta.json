@@ -1,0 +1,14 @@
+{
+  "title": "Side effects và useEffect",
+  "description": "useEffect chấp nhận callback function (hay còn được gọi là 'effect' function), được chạy mặc định mỗi lần re-render. Nó chạy một lần khi component mount, cũng là thời điểm phù hợp để thực hiện side effect trong một lifecycle của component.",
+  "tags": [
+    "react",
+    "side",
+    "effects",
+    "useeffect"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

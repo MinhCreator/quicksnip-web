@@ -1,0 +1,15 @@
+{
+  "title": "Stopwatch",
+  "description": "Stopwatch code example for useref patterns.",
+  "tags": [
+    "react",
+    "useref",
+    "stopwatch"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Auth in Route Handler",
+  "description": "Auth in Route Handler code example for authentication.",
+  "tags": [
+    "nextjs",
+    "authentication",
+    "auth",
+    "route",
+    "handler"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "next",
+    "next-auth"
+  ]
+}

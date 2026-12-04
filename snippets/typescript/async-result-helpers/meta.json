@@ -1,0 +1,15 @@
+{
+  "title": "Async result helpers",
+  "description": "Async result helpers code example for result / either type.",
+  "tags": [
+    "result",
+    "either",
+    "type",
+    "async",
+    "helpers"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

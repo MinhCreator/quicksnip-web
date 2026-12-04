@@ -1,0 +1,14 @@
+{
+  "title": "Property-Based Testing",
+  "description": "Property-Based Testing code example for testing with pytest.",
+  "tags": [
+    "testing",
+    "pytest",
+    "property",
+    "based"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

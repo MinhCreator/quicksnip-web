@@ -1,0 +1,17 @@
+{
+  "title": "Server Action with useActionState",
+  "description": "Server Action with useActionState code example for server actions.",
+  "tags": [
+    "nextjs",
+    "server",
+    "actions",
+    "action",
+    "useactionstate"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

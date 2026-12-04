@@ -1,0 +1,14 @@
+{
+  "title": "Count occurrences",
+  "description": "Count occurrences code example for string utilities.",
+  "tags": [
+    "string",
+    "utilities",
+    "count",
+    "occurrences"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

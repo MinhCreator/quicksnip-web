@@ -1,0 +1,13 @@
+{
+  "title": "Domain Model Example",
+  "description": "Domain Model Example code example for model patterns.",
+  "tags": [
+    "django",
+    "model",
+    "domain"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

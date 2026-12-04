@@ -1,0 +1,12 @@
+{
+  "title": "Wildcards",
+  "description": "Wildcards code example for generics.",
+  "tags": [
+    "generics",
+    "wildcards"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

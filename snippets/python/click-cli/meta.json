@@ -1,0 +1,13 @@
+{
+  "title": "Click CLI",
+  "description": "Click CLI code example for cli with click/typer.",
+  "tags": [
+    "cli",
+    "click",
+    "typer"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

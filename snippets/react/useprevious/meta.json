@@ -1,0 +1,16 @@
+{
+  "title": "usePrevious",
+  "description": "usePrevious code example for custom hooks.",
+  "tags": [
+    "react",
+    "custom",
+    "hooks",
+    "useprevious"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

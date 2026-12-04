@@ -1,0 +1,14 @@
+{
+  "title": "Sleep / delay",
+  "description": "Sleep / delay code example for async / promise patterns.",
+  "tags": [
+    "async",
+    "promise",
+    "sleep",
+    "delay"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

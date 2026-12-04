@@ -1,0 +1,13 @@
+{
+  "title": "Testing — Conftest",
+  "description": "Testing — Conftest code example for testing.",
+  "tags": [
+    "fastapi",
+    "testing",
+    "conftest"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

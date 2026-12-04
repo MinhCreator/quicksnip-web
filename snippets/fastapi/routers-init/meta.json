@@ -1,0 +1,13 @@
+{
+  "title": "Routers — __Init__",
+  "description": "Routers — __Init__ code example for routers.",
+  "tags": [
+    "fastapi",
+    "routers",
+    "init"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

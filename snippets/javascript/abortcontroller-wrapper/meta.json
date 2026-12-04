@@ -1,0 +1,15 @@
+{
+  "title": "AbortController wrapper",
+  "description": "AbortController wrapper code example for fetch api & http.",
+  "tags": [
+    "fetch",
+    "api",
+    "http",
+    "abortcontroller",
+    "wrapper"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

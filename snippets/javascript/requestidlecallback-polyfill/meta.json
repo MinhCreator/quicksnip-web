@@ -1,0 +1,14 @@
+{
+  "title": "requestIdleCallback polyfill",
+  "description": "requestIdleCallback polyfill code example for polyfills & compatibility.",
+  "tags": [
+    "polyfills",
+    "compatibility",
+    "requestidlecallback",
+    "polyfill"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

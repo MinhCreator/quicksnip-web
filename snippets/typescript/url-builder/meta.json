@@ -1,0 +1,12 @@
+{
+  "title": "URL Builder",
+  "description": "URL Builder code example for builder pattern.",
+  "tags": [
+    "builder",
+    "url"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

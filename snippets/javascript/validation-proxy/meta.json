@@ -1,0 +1,13 @@
+{
+  "title": "Validation proxy",
+  "description": "Validation proxy code example for proxy & reflect.",
+  "tags": [
+    "proxy",
+    "reflect",
+    "validation"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

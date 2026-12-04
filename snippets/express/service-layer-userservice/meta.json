@@ -1,0 +1,14 @@
+{
+  "title": "Service Layer — Userservice",
+  "description": "Service Layer — Userservice code example for service layer.",
+  "tags": [
+    "express",
+    "service",
+    "layer",
+    "userservice"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

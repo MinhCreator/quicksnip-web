@@ -1,0 +1,15 @@
+{
+  "title": "PostgreSQL Repository Pattern",
+  "description": "PostgreSQL Repository Pattern code example for database integration.",
+  "tags": [
+    "express",
+    "database",
+    "integration",
+    "postgresql",
+    "repository"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

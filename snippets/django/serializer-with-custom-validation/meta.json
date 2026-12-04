@@ -1,0 +1,16 @@
+{
+  "title": "Serializer with Custom Validation",
+  "description": "Serializer with Custom Validation code example for drf serializers.",
+  "tags": [
+    "django",
+    "drf",
+    "serializers",
+    "serializer",
+    "custom",
+    "validation"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

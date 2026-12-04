@@ -1,0 +1,15 @@
+{
+  "title": "Debounced resize handler",
+  "description": "Debounced resize handler code example for event handling.",
+  "tags": [
+    "event",
+    "handling",
+    "debounced",
+    "resize",
+    "handler"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

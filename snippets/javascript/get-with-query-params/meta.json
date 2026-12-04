@@ -1,0 +1,16 @@
+{
+  "title": "GET with query params",
+  "description": "GET with query params code example for fetch api & http.",
+  "tags": [
+    "fetch",
+    "api",
+    "http",
+    "get",
+    "query",
+    "params"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

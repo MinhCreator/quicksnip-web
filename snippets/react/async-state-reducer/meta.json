@@ -1,0 +1,17 @@
+{
+  "title": "Async State Reducer",
+  "description": "Async State Reducer code example for usereducer.",
+  "tags": [
+    "react",
+    "usereducer",
+    "async",
+    "state",
+    "reducer"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

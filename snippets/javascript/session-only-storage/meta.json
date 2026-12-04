@@ -1,0 +1,13 @@
+{
+  "title": "Session-only storage",
+  "description": "Session-only storage code example for storage.",
+  "tags": [
+    "storage",
+    "session",
+    "only"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

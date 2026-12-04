@@ -1,0 +1,16 @@
+{
+  "title": "In Server Actions",
+  "description": "In Server Actions code example for redirects.",
+  "tags": [
+    "nextjs",
+    "redirects",
+    "server",
+    "actions"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "next"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Collections Utilities",
+  "description": "Collections Utilities code example for collections & streams.",
+  "tags": [
+    "collections",
+    "streams",
+    "utilities"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

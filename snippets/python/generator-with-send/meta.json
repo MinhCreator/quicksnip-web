@@ -1,0 +1,14 @@
+{
+  "title": "Generator with Send",
+  "description": "Generator with Send code example for generators and iterators.",
+  "tags": [
+    "generators",
+    "iterators",
+    "generator",
+    "send"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

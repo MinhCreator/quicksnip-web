@@ -1,0 +1,13 @@
+{
+  "title": "Các quy tắc của hooks",
+  "description": "2. Hooks chỉ có thể sử dụng trong function components (chúng không thể dùng trong Javascript function bình thường hay class components).",
+  "tags": [
+    "react",
+    "quy",
+    "hooks"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

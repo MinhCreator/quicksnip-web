@@ -1,0 +1,13 @@
+{
+  "title": "Routers — Auth",
+  "description": "Routers — Auth code example for routers.",
+  "tags": [
+    "fastapi",
+    "routers",
+    "auth"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

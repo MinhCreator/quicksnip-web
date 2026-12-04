@@ -1,0 +1,17 @@
+{
+  "title": "Form Submit",
+  "description": "Form Submit code example for event handlers.",
+  "tags": [
+    "react",
+    "event",
+    "handlers",
+    "form",
+    "submit"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

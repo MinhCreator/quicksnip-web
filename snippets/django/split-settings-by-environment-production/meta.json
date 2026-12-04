@@ -1,0 +1,15 @@
+{
+  "title": "Split Settings by Environment — Production",
+  "description": "Split Settings by Environment — Production code example for split settings by environment.",
+  "tags": [
+    "django",
+    "split",
+    "settings",
+    "environment",
+    "production"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

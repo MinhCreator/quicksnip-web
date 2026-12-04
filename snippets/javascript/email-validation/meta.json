@@ -1,0 +1,14 @@
+{
+  "title": "Email validation",
+  "description": "Email validation code example for regular expressions.",
+  "tags": [
+    "regular",
+    "expressions",
+    "email",
+    "validation"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

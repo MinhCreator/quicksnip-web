@@ -1,0 +1,13 @@
+{
+  "title": "File & Path Operations",
+  "description": "File & Path Operations code example for file i/o.",
+  "tags": [
+    "file",
+    "path",
+    "operations"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

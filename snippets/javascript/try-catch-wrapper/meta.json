@@ -1,0 +1,15 @@
+{
+  "title": "Try-catch wrapper",
+  "description": "Try-catch wrapper code example for error handling.",
+  "tags": [
+    "error",
+    "handling",
+    "try",
+    "catch",
+    "wrapper"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

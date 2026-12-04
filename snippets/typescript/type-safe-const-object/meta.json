@@ -1,0 +1,16 @@
+{
+  "title": "Type-safe const object",
+  "description": "Type-safe const object code example for satisfies + as const.",
+  "tags": [
+    "satisfies",
+    "as",
+    "const",
+    "type",
+    "safe",
+    "object"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

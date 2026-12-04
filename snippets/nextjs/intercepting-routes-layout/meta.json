@@ -1,0 +1,14 @@
+{
+  "title": "Intercepting Routes — Layout",
+  "description": "Intercepting Routes — Layout code example for intercepting routes.",
+  "tags": [
+    "nextjs",
+    "intercepting",
+    "routes",
+    "layout"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

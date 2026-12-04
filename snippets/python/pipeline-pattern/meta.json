@@ -1,0 +1,13 @@
+{
+  "title": "Pipeline Pattern",
+  "description": "Pipeline Pattern code example for data processing patterns.",
+  "tags": [
+    "data",
+    "processing",
+    "pipeline"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

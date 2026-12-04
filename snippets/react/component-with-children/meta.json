@@ -1,0 +1,15 @@
+{
+  "title": "Component with Children",
+  "description": "Component with Children code example for functional components.",
+  "tags": [
+    "react",
+    "functional",
+    "components",
+    "component",
+    "children"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

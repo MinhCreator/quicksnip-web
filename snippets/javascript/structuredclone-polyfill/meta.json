@@ -1,0 +1,14 @@
+{
+  "title": "structuredClone polyfill",
+  "description": "structuredClone polyfill code example for polyfills & compatibility.",
+  "tags": [
+    "polyfills",
+    "compatibility",
+    "structuredclone",
+    "polyfill"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

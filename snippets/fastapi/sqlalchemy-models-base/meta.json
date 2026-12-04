@@ -1,0 +1,14 @@
+{
+  "title": "SQLAlchemy Models — Base",
+  "description": "SQLAlchemy Models — Base code example for sqlalchemy models.",
+  "tags": [
+    "fastapi",
+    "sqlalchemy",
+    "models",
+    "base"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

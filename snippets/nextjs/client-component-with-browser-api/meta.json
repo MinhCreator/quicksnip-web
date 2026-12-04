@@ -1,0 +1,18 @@
+{
+  "title": "Client Component with Browser API",
+  "description": "Client Component with Browser API code example for client components.",
+  "tags": [
+    "nextjs",
+    "client",
+    "components",
+    "component",
+    "browser",
+    "api"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

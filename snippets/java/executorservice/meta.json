@@ -1,0 +1,13 @@
+{
+  "title": "ExecutorService",
+  "description": "ExecutorService code example for concurrency & threading.",
+  "tags": [
+    "concurrency",
+    "threading",
+    "executorservice"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

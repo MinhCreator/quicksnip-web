@@ -1,0 +1,14 @@
+{
+  "title": "Pad to length",
+  "description": "Pad to length code example for string utilities.",
+  "tags": [
+    "string",
+    "utilities",
+    "pad",
+    "length"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

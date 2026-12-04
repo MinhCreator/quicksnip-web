@@ -1,0 +1,13 @@
+{
+  "title": "Map",
+  "description": "Map code example for collections & streams.",
+  "tags": [
+    "collections",
+    "streams",
+    "map"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

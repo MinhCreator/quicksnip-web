@@ -1,0 +1,16 @@
+{
+  "title": "CSS type safe properties",
+  "description": "CSS type safe properties code example for template literal types.",
+  "tags": [
+    "template",
+    "literal",
+    "types",
+    "css",
+    "type",
+    "safe"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Match hex color",
+  "description": "Match hex color code example for regular expressions.",
+  "tags": [
+    "regular",
+    "expressions",
+    "match",
+    "hex",
+    "color"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

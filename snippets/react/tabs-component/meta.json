@@ -1,0 +1,15 @@
+{
+  "title": "Tabs Component",
+  "description": "Tabs Component code example for tabs component.",
+  "tags": [
+    "react",
+    "tabs",
+    "component"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Sealed Interface",
+  "description": "Sealed Interface code example for sealed classes.",
+  "tags": [
+    "sealed",
+    "classes",
+    "interface"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

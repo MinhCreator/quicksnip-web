@@ -1,0 +1,14 @@
+{
+  "title": "Feature flags",
+  "description": "Feature flags code example for configuration & environment.",
+  "tags": [
+    "configuration",
+    "environment",
+    "feature",
+    "flags"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

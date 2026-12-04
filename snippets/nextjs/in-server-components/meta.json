@@ -1,0 +1,16 @@
+{
+  "title": "In Server Components",
+  "description": "In Server Components code example for redirects.",
+  "tags": [
+    "nextjs",
+    "redirects",
+    "server",
+    "components"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "next"
+  ]
+}

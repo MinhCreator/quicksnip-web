@@ -1,0 +1,15 @@
+{
+  "title": "Array.flat polyfill",
+  "description": "Array.flat polyfill code example for polyfills & compatibility.",
+  "tags": [
+    "polyfills",
+    "compatibility",
+    "array",
+    "flat",
+    "polyfill"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Using the Context",
+  "description": "Using the Context code example for usecontext + usereducer.",
+  "tags": [
+    "react",
+    "usecontext",
+    "usereducer",
+    "context"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

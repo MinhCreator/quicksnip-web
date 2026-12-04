@@ -1,0 +1,14 @@
+{
+  "title": "Basic Dynamic Route",
+  "description": "Basic Dynamic Route code example for dynamic routes.",
+  "tags": [
+    "nextjs",
+    "dynamic",
+    "routes",
+    "route"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

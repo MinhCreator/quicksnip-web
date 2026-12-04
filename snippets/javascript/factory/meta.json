@@ -1,0 +1,12 @@
+{
+  "title": "Factory",
+  "description": "Factory code example for design patterns.",
+  "tags": [
+    "design",
+    "factory"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

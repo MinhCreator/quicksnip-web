@@ -1,0 +1,16 @@
+{
+  "title": "useDebounce",
+  "description": "useDebounce code example for custom hooks.",
+  "tags": [
+    "react",
+    "custom",
+    "hooks",
+    "usedebounce"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

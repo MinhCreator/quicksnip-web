@@ -1,0 +1,17 @@
+{
+  "title": "MongoDB with Mongoose",
+  "description": "MongoDB with Mongoose code example for database integration.",
+  "tags": [
+    "express",
+    "database",
+    "integration",
+    "mongodb",
+    "mongoose"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "mongoose"
+  ]
+}

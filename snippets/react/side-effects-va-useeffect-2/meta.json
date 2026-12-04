@@ -1,0 +1,14 @@
+{
+  "title": "Side effects và useEffect",
+  "description": "Để tránh thực hiện callback sau mỗi lần render, chúng ta có thể tạo argument thứ 2 là một array (mảng) trống:",
+  "tags": [
+    "react",
+    "side",
+    "effects",
+    "useeffect"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

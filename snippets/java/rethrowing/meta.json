@@ -1,0 +1,13 @@
+{
+  "title": "Rethrowing",
+  "description": "Rethrowing code example for exception handling.",
+  "tags": [
+    "exception",
+    "handling",
+    "rethrowing"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

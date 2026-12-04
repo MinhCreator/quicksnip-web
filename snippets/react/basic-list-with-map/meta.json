@@ -1,0 +1,14 @@
+{
+  "title": "Basic List with Map",
+  "description": "Basic List with Map code example for list rendering.",
+  "tags": [
+    "react",
+    "list",
+    "rendering",
+    "map"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

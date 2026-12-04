@@ -1,0 +1,15 @@
+{
+  "title": "String.replaceAll polyfill",
+  "description": "String.replaceAll polyfill code example for polyfills & compatibility.",
+  "tags": [
+    "polyfills",
+    "compatibility",
+    "string",
+    "replaceall",
+    "polyfill"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

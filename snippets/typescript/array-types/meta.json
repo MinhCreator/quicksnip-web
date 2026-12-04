@@ -1,0 +1,13 @@
+{
+  "title": "Array types",
+  "description": "Array types code example for basic types & interfaces.",
+  "tags": [
+    "types",
+    "interfaces",
+    "array"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

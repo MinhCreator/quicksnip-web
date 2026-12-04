@@ -1,0 +1,16 @@
+{
+  "title": "Server Component as Children to Client Component",
+  "description": "Server Component as Children to Client Component code example for server + client composition pattern.",
+  "tags": [
+    "nextjs",
+    "server",
+    "client",
+    "composition",
+    "component",
+    "as"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

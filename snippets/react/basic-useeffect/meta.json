@@ -1,0 +1,14 @@
+{
+  "title": "Basic useEffect",
+  "description": "Basic useEffect code example for useeffect patterns.",
+  "tags": [
+    "react",
+    "useeffect"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

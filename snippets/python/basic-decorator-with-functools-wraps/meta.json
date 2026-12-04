@@ -1,0 +1,14 @@
+{
+  "title": "Basic Decorator with functools.wraps",
+  "description": "Basic Decorator with functools.wraps code example for decorators.",
+  "tags": [
+    "decorators",
+    "decorator",
+    "functools",
+    "wraps"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

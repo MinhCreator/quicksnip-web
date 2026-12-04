@@ -1,0 +1,16 @@
+{
+  "title": "Minimal Express Server",
+  "description": "Minimal Express Server code example for basic server setup.",
+  "tags": [
+    "express",
+    "server",
+    "setup",
+    "minimal"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "express"
+  ]
+}

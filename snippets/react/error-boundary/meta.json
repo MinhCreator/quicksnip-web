@@ -1,0 +1,15 @@
+{
+  "title": "Error Boundary",
+  "description": "Error Boundary code example for error boundary.",
+  "tags": [
+    "react",
+    "error",
+    "boundary"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

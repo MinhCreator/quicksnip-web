@@ -1,0 +1,12 @@
+{
+  "title": "Throttling",
+  "description": "Throttling code example for throttling.",
+  "tags": [
+    "django",
+    "throttling"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

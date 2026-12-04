@@ -1,0 +1,15 @@
+{
+  "title": "Update query param",
+  "description": "Update query param code example for url & query string.",
+  "tags": [
+    "url",
+    "query",
+    "string",
+    "update",
+    "param"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

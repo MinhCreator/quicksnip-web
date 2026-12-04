@@ -1,0 +1,16 @@
+{
+  "title": "Middleware with Redirects and Headers",
+  "description": "Middleware with Redirects and Headers code example for middleware.",
+  "tags": [
+    "nextjs",
+    "middleware",
+    "redirects",
+    "headers"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "next"
+  ]
+}

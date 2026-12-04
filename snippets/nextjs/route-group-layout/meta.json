@@ -1,0 +1,15 @@
+{
+  "title": "Route Group Layout",
+  "description": "Route Group Layout code example for layouts.",
+  "tags": [
+    "nextjs",
+    "layouts",
+    "route",
+    "group",
+    "layout"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

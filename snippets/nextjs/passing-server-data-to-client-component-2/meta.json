@@ -1,0 +1,18 @@
+{
+  "title": "Passing Server Data to Client Component",
+  "description": "Passing Server Data to Client Component code example for server + client composition pattern.",
+  "tags": [
+    "nextjs",
+    "server",
+    "client",
+    "composition",
+    "passing",
+    "data"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Observer",
+  "description": "Observer code example for design patterns.",
+  "tags": [
+    "design",
+    "observer"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

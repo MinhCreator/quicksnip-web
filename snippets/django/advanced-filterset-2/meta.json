@@ -1,0 +1,14 @@
+{
+  "title": "Advanced FilterSet",
+  "description": "Advanced FilterSet code example for filtering.",
+  "tags": [
+    "django",
+    "filtering",
+    "advanced",
+    "filterset"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

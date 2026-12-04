@@ -1,0 +1,15 @@
+{
+  "title": "Dynamic Metadata",
+  "description": "Dynamic Metadata code example for dynamic metadata.",
+  "tags": [
+    "nextjs",
+    "dynamic",
+    "metadata"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "next"
+  ]
+}

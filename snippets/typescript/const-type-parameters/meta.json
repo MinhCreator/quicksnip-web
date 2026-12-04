@@ -1,0 +1,14 @@
+{
+  "title": "Const type parameters",
+  "description": "Const type parameters code example for generics.",
+  "tags": [
+    "generics",
+    "const",
+    "type",
+    "parameters"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

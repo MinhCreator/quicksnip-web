@@ -1,0 +1,14 @@
+{
+  "title": "Basic Model",
+  "description": "Basic Model code example for pydantic v2 models.",
+  "tags": [
+    "pydantic",
+    "v2",
+    "models",
+    "model"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

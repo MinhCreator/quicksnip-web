@@ -1,0 +1,15 @@
+{
+  "title": "Server Entry Point",
+  "description": "Server Entry Point code example for basic server setup.",
+  "tags": [
+    "express",
+    "server",
+    "setup",
+    "entry",
+    "point"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,16 @@
+{
+  "title": "useOnlineStatus",
+  "description": "useOnlineStatus code example for custom hooks.",
+  "tags": [
+    "react",
+    "custom",
+    "hooks",
+    "useonlinestatus"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

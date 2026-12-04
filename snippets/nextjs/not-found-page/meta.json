@@ -1,0 +1,16 @@
+{
+  "title": "Not Found Page",
+  "description": "Not Found Page code example for loading & error ui.",
+  "tags": [
+    "nextjs",
+    "loading",
+    "error",
+    "ui",
+    "not",
+    "found"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

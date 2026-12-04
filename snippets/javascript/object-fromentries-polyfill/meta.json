@@ -1,0 +1,15 @@
+{
+  "title": "Object.fromEntries polyfill",
+  "description": "Object.fromEntries polyfill code example for polyfills & compatibility.",
+  "tags": [
+    "polyfills",
+    "compatibility",
+    "object",
+    "fromentries",
+    "polyfill"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

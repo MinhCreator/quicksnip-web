@@ -1,0 +1,13 @@
+{
+  "title": "Basic Async Function",
+  "description": "Basic Async Function code example for async/await patterns.",
+  "tags": [
+    "async",
+    "await",
+    "function"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

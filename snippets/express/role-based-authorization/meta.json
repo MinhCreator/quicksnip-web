@@ -1,0 +1,15 @@
+{
+  "title": "Role-Based Authorization",
+  "description": "Role-Based Authorization code example for middleware patterns.",
+  "tags": [
+    "express",
+    "middleware",
+    "role",
+    "based",
+    "authorization"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

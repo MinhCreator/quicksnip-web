@@ -1,0 +1,16 @@
+{
+  "title": "Catch-All Route",
+  "description": "Catch-All Route code example for dynamic routes.",
+  "tags": [
+    "nextjs",
+    "dynamic",
+    "routes",
+    "catch",
+    "all",
+    "route"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

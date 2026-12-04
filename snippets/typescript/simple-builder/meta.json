@@ -1,0 +1,12 @@
+{
+  "title": "Simple builder",
+  "description": "Simple builder code example for builder pattern.",
+  "tags": [
+    "builder",
+    "simple"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

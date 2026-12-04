@@ -1,0 +1,15 @@
+{
+  "title": "Image Optimization",
+  "description": "Image Optimization code example for image optimization.",
+  "tags": [
+    "nextjs",
+    "image",
+    "optimization"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "next"
+  ]
+}

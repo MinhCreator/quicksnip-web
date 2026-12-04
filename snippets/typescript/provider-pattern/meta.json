@@ -1,0 +1,13 @@
+{
+  "title": "Provider pattern",
+  "description": "Provider pattern code example for dependency injection.",
+  "tags": [
+    "dependency",
+    "injection",
+    "provider"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

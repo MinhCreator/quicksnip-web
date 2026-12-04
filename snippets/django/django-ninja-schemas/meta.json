@@ -1,0 +1,13 @@
+{
+  "title": "Django Ninja — Schemas",
+  "description": "Django Ninja — Schemas code example for django ninja.",
+  "tags": [
+    "django",
+    "ninja",
+    "schemas"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

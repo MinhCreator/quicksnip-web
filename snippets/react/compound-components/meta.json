@@ -1,0 +1,15 @@
+{
+  "title": "Compound Components",
+  "description": "Compound Components code example for compound components.",
+  "tags": [
+    "react",
+    "compound",
+    "components"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

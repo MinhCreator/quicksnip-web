@@ -1,0 +1,16 @@
+{
+  "title": "Hiển thị có điều kiện các components với ternaries và short-circuiting",
+  "description": "Hiển thị có điều kiện các components với ternaries và short-circuiting:",
+  "tags": [
+    "react",
+    "component",
+    "prop",
+    "hi",
+    "th",
+    "ki"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

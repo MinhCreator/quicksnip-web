@@ -1,0 +1,14 @@
+{
+  "title": "Retry with backoff",
+  "description": "Retry with backoff code example for async / promise patterns.",
+  "tags": [
+    "async",
+    "promise",
+    "retry",
+    "backoff"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

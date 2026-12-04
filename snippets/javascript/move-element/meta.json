@@ -1,0 +1,14 @@
+{
+  "title": "Move element",
+  "description": "Move element code example for array utilities.",
+  "tags": [
+    "array",
+    "utilities",
+    "move",
+    "element"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

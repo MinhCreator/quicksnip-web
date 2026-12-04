@@ -1,0 +1,15 @@
+{
+  "title": "Sealed Hierarchy with non-sealed permit",
+  "description": "Sealed Hierarchy with non-sealed permit code example for sealed classes.",
+  "tags": [
+    "sealed",
+    "classes",
+    "hierarchy",
+    "non",
+    "permit"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

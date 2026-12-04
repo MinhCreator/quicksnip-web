@@ -1,0 +1,15 @@
+{
+  "title": "Celery Background Tasks — Email_Tasks",
+  "description": "Celery Background Tasks — Email_Tasks code example for celery background tasks.",
+  "tags": [
+    "django",
+    "celery",
+    "background",
+    "tasks",
+    "email"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

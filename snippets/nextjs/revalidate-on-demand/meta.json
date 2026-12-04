@@ -1,0 +1,17 @@
+{
+  "title": "Revalidate on Demand",
+  "description": "Revalidate on Demand code example for data fetching patterns.",
+  "tags": [
+    "nextjs",
+    "data",
+    "fetching",
+    "revalidate",
+    "demand"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "next"
+  ]
+}

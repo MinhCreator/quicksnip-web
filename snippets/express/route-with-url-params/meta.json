@@ -1,0 +1,15 @@
+{
+  "title": "Route with URL Params",
+  "description": "Route with URL Params code example for routing patterns.",
+  "tags": [
+    "express",
+    "routing",
+    "route",
+    "url",
+    "params"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

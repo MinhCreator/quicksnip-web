@@ -1,0 +1,15 @@
+{
+  "title": "Custom User Model — Base",
+  "description": "Custom User Model — Base code example for custom user model.",
+  "tags": [
+    "django",
+    "custom",
+    "user",
+    "model",
+    "base"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

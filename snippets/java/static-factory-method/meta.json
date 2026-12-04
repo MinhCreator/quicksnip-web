@@ -1,0 +1,14 @@
+{
+  "title": "Static Factory Method",
+  "description": "Static Factory Method code example for oop — factory pattern.",
+  "tags": [
+    "oop",
+    "factory",
+    "static",
+    "method"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

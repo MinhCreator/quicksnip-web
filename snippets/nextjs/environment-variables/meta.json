@@ -1,0 +1,13 @@
+{
+  "title": "Environment Variables",
+  "description": "Environment Variables code example for environment variables.",
+  "tags": [
+    "nextjs",
+    "environment",
+    "variables"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

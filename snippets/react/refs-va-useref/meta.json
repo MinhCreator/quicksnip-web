@@ -1,0 +1,13 @@
+{
+  "title": "Refs và useRef",
+  "description": "Khi đã tạo reference, chúng ta sử dụng property hiện có để chỉnh sửa (modify-mutate) các properties của element đó. Hoặc chúng ta có thể call bất kỳ methods nào trên element đó (như .focus() để focus một input).",
+  "tags": [
+    "react",
+    "refs",
+    "useref"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

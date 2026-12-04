@@ -1,0 +1,15 @@
+{
+  "title": "ReadOnly ModelViewSet",
+  "description": "ReadOnly ModelViewSet code example for viewsets and routers.",
+  "tags": [
+    "django",
+    "viewsets",
+    "routers",
+    "readonly",
+    "modelviewset"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

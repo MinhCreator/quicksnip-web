@@ -1,0 +1,19 @@
+{
+  "title": "App React cơ bản nhất yêu cầu 3 thứ",
+  "description": "App React cơ bản nhất yêu cầu 3 thứ:",
+  "tags": [
+    "react",
+    "element",
+    "jsx",
+    "app",
+    "nh",
+    "th"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react",
+    "react-dom"
+  ]
+}

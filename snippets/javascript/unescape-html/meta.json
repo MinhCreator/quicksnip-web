@@ -1,0 +1,14 @@
+{
+  "title": "Unescape HTML",
+  "description": "Unescape HTML code example for string utilities.",
+  "tags": [
+    "string",
+    "utilities",
+    "unescape",
+    "html"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

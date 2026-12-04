@@ -1,0 +1,15 @@
+{
+  "title": "Base Model with UUID and Timestamps",
+  "description": "Base Model with UUID and Timestamps code example for model patterns.",
+  "tags": [
+    "django",
+    "model",
+    "base",
+    "uuid",
+    "timestamps"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

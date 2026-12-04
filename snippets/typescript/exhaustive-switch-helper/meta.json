@@ -1,0 +1,15 @@
+{
+  "title": "Exhaustive switch helper",
+  "description": "Exhaustive switch helper code example for discriminated unions.",
+  "tags": [
+    "discriminated",
+    "unions",
+    "exhaustive",
+    "switch",
+    "helper"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

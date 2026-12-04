@@ -1,0 +1,15 @@
+{
+  "title": "Custom Error Class",
+  "description": "Custom Error Class code example for error handling.",
+  "tags": [
+    "express",
+    "error",
+    "handling",
+    "custom",
+    "class"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

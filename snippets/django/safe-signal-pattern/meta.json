@@ -1,0 +1,14 @@
+{
+  "title": "Safe Signal Pattern",
+  "description": "Safe Signal Pattern code example for signals.",
+  "tags": [
+    "django",
+    "signals",
+    "safe",
+    "signal"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

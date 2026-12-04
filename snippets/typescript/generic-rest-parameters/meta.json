@@ -1,0 +1,15 @@
+{
+  "title": "Generic rest parameters",
+  "description": "Generic rest parameters code example for functions & overloads.",
+  "tags": [
+    "functions",
+    "overloads",
+    "generic",
+    "rest",
+    "parameters"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

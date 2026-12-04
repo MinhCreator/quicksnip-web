@@ -1,0 +1,16 @@
+{
+  "title": "VS Code React Functional Component Template",
+  "description": "An ES7 React extension snippet definition for a functional component with an exported default.",
+  "tags": [
+    "react",
+    "functional",
+    "component",
+    "template"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

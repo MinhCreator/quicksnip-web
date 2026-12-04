@@ -1,0 +1,14 @@
+{
+  "title": "Basic ModelViewSet",
+  "description": "Basic ModelViewSet code example for viewsets and routers.",
+  "tags": [
+    "django",
+    "viewsets",
+    "routers",
+    "modelviewset"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

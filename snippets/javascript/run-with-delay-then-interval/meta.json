@@ -1,0 +1,16 @@
+{
+  "title": "Run with delay then interval",
+  "description": "Run with delay then interval code example for timers & intervals.",
+  "tags": [
+    "timers",
+    "intervals",
+    "run",
+    "delay",
+    "then",
+    "interval"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,14 @@
+{
+  "title": "JWT Authentication — Base",
+  "description": "JWT Authentication — Base code example for jwt authentication.",
+  "tags": [
+    "django",
+    "jwt",
+    "authentication",
+    "base"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

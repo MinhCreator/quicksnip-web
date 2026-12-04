@@ -1,0 +1,14 @@
+{
+  "title": "Deep readonly",
+  "description": "Deep readonly code example for mapped types.",
+  "tags": [
+    "mapped",
+    "types",
+    "deep",
+    "readonly"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

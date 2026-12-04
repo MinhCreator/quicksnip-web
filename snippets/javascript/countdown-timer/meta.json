@@ -1,0 +1,14 @@
+{
+  "title": "Countdown timer",
+  "description": "Countdown timer code example for timers & intervals.",
+  "tags": [
+    "timers",
+    "intervals",
+    "countdown",
+    "timer"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

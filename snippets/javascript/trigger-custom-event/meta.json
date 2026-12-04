@@ -1,0 +1,14 @@
+{
+  "title": "Trigger custom event",
+  "description": "Trigger custom event code example for event handling.",
+  "tags": [
+    "event",
+    "handling",
+    "trigger",
+    "custom"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

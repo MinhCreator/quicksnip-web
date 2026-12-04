@@ -1,0 +1,13 @@
+{
+  "title": "Context và useContext",
+  "description": "Trong React, chúng ta nên tránh tạo ra các multiple props để chuyển data xuống 2 hay nhiều level từ một parent component:",
+  "tags": [
+    "react",
+    "context",
+    "usecontext"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

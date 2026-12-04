@@ -1,0 +1,13 @@
+{
+  "title": "Enum Strategy",
+  "description": "Enum Strategy code example for oop — strategy pattern.",
+  "tags": [
+    "oop",
+    "strategy",
+    "enum"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

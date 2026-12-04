@@ -1,0 +1,13 @@
+{
+  "title": "Async Database — Database",
+  "description": "Async Database — Database code example for async database.",
+  "tags": [
+    "fastapi",
+    "async",
+    "database"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

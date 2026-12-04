@@ -1,0 +1,12 @@
+{
+  "title": "WebSocket",
+  "description": "WebSocket code example for websocket.",
+  "tags": [
+    "fastapi",
+    "websocket"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

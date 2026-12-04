@@ -1,0 +1,14 @@
+{
+  "title": "Chunk array into groups",
+  "description": "Chunk array into groups code example for array utilities.",
+  "tags": [
+    "array",
+    "utilities",
+    "chunk",
+    "groups"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

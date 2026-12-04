@@ -1,0 +1,16 @@
+{
+  "title": "Map with default factory",
+  "description": "Map with default factory code example for maps, sets & weak collections.",
+  "tags": [
+    "maps",
+    "sets",
+    "weak",
+    "collections",
+    "map",
+    "default"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Traditional Strategy",
+  "description": "Traditional Strategy code example for oop — strategy pattern.",
+  "tags": [
+    "oop",
+    "strategy",
+    "traditional"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

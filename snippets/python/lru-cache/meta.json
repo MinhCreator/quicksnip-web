@@ -1,0 +1,13 @@
+{
+  "title": "LRU Cache",
+  "description": "LRU Cache code example for performance patterns.",
+  "tags": [
+    "performance",
+    "lru",
+    "cache"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

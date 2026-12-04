@@ -1,0 +1,14 @@
+{
+  "title": "useImperativeHandle",
+  "description": "useImperativeHandle code example for useimperativehandle.",
+  "tags": [
+    "react",
+    "useimperativehandle"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

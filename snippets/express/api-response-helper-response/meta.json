@@ -1,0 +1,14 @@
+{
+  "title": "API Response Helper — Response",
+  "description": "API Response Helper — Response code example for api response helper.",
+  "tags": [
+    "express",
+    "api",
+    "response",
+    "helper"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,14 @@
+{
+  "title": "URL validation",
+  "description": "URL validation code example for regular expressions.",
+  "tags": [
+    "regular",
+    "expressions",
+    "url",
+    "validation"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Snake case",
+  "description": "Snake case code example for string utilities.",
+  "tags": [
+    "string",
+    "utilities",
+    "snake",
+    "case"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

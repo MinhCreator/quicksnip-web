@@ -1,0 +1,16 @@
+{
+  "title": "POST with JSON body",
+  "description": "POST with JSON body code example for fetch api & http.",
+  "tags": [
+    "fetch",
+    "api",
+    "http",
+    "post",
+    "json",
+    "body"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

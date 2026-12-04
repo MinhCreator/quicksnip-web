@@ -1,0 +1,16 @@
+{
+  "title": "Props không thể thay đổi được (mutated)",
+  "description": "Props không thể thay đổi được (mutated):",
+  "tags": [
+    "react",
+    "component",
+    "prop",
+    "props",
+    "kh",
+    "ng"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

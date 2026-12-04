@@ -1,0 +1,16 @@
+{
+  "title": "Alembic Async Migration Config — Env",
+  "description": "Alembic Async Migration Config — Env code example for alembic async migration config.",
+  "tags": [
+    "fastapi",
+    "alembic",
+    "async",
+    "migration",
+    "config",
+    "env"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

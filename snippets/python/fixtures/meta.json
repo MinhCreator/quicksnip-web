@@ -1,0 +1,13 @@
+{
+  "title": "Fixtures",
+  "description": "Fixtures code example for testing with pytest.",
+  "tags": [
+    "testing",
+    "pytest",
+    "fixtures"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

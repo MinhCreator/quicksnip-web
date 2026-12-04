@@ -1,0 +1,16 @@
+{
+  "title": "Joi Schemas",
+  "description": "Joi Schemas code example for validation schemas.",
+  "tags": [
+    "express",
+    "validation",
+    "schemas",
+    "joi"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "joi"
+  ]
+}

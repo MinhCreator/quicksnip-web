@@ -1,0 +1,13 @@
+{
+  "title": "Classic Builder",
+  "description": "Classic Builder code example for oop — builder pattern.",
+  "tags": [
+    "oop",
+    "builder",
+    "classic"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Split Settings by Environment — Development",
+  "description": "Split Settings by Environment — Development code example for split settings by environment.",
+  "tags": [
+    "django",
+    "split",
+    "settings",
+    "environment",
+    "development"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

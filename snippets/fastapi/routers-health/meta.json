@@ -1,0 +1,13 @@
+{
+  "title": "Routers — Health",
+  "description": "Routers — Health code example for routers.",
+  "tags": [
+    "fastapi",
+    "routers",
+    "health"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

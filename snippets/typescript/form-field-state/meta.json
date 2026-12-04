@@ -1,0 +1,15 @@
+{
+  "title": "Form field state",
+  "description": "Form field state code example for discriminated unions.",
+  "tags": [
+    "discriminated",
+    "unions",
+    "form",
+    "field",
+    "state"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

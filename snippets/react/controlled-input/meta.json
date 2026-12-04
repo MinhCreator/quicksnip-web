@@ -1,0 +1,16 @@
+{
+  "title": "Controlled Input",
+  "description": "Controlled Input code example for usestate patterns.",
+  "tags": [
+    "react",
+    "usestate",
+    "controlled",
+    "input"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

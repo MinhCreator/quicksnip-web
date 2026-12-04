@@ -1,0 +1,13 @@
+{
+  "title": "Slugify",
+  "description": "Slugify code example for string utilities.",
+  "tags": [
+    "string",
+    "utilities",
+    "slugify"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

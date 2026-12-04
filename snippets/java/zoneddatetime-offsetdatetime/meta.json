@@ -1,0 +1,14 @@
+{
+  "title": "ZonedDateTime / OffsetDateTime",
+  "description": "ZonedDateTime / OffsetDateTime code example for date & time.",
+  "tags": [
+    "date",
+    "time",
+    "zoneddatetime",
+    "offsetdatetime"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

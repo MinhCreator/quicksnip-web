@@ -1,0 +1,18 @@
+{
+  "title": "Reading Latest State in Async Code",
+  "description": "Reading Latest State in Async Code code example for useref patterns.",
+  "tags": [
+    "react",
+    "useref",
+    "reading",
+    "latest",
+    "state",
+    "async"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

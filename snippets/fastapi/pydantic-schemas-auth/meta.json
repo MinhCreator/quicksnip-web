@@ -1,0 +1,14 @@
+{
+  "title": "Pydantic Schemas — Auth",
+  "description": "Pydantic Schemas — Auth code example for pydantic schemas.",
+  "tags": [
+    "fastapi",
+    "pydantic",
+    "schemas",
+    "auth"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

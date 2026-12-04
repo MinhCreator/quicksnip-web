@@ -1,0 +1,16 @@
+{
+  "title": "Custom Management Commands — Cleanup_Expired_Orders",
+  "description": "Custom Management Commands — Cleanup_Expired_Orders code example for custom management commands.",
+  "tags": [
+    "django",
+    "custom",
+    "management",
+    "commands",
+    "cleanup",
+    "expired"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

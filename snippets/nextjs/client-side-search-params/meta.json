@@ -1,0 +1,17 @@
+{
+  "title": "Client-Side Search Params",
+  "description": "Client-Side Search Params code example for search params.",
+  "tags": [
+    "nextjs",
+    "search",
+    "params",
+    "client",
+    "side"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "next"
+  ]
+}

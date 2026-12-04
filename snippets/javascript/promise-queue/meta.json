@@ -1,0 +1,13 @@
+{
+  "title": "Promise queue",
+  "description": "Promise queue code example for async / promise patterns.",
+  "tags": [
+    "async",
+    "promise",
+    "queue"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

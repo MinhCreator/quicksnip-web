@@ -1,0 +1,14 @@
+{
+  "title": "Fluent Interface",
+  "description": "Fluent Interface code example for oop — builder pattern.",
+  "tags": [
+    "oop",
+    "builder",
+    "fluent",
+    "interface"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

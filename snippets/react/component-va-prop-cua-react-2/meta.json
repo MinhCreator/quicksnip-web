@@ -1,0 +1,13 @@
+{
+  "title": "Component và Prop của React",
+  "description": "Fragment là các components được dùng để hiển thị các loại component mà không cần thêm element vào DOM. Fragments phù hợp với conditional logic:",
+  "tags": [
+    "react",
+    "component",
+    "prop"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

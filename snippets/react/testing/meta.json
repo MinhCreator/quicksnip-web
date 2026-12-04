@@ -1,0 +1,14 @@
+{
+  "title": "Testing",
+  "description": "Testing code example for testing.",
+  "tags": [
+    "react",
+    "testing"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "@testing-library/react"
+  ]
+}

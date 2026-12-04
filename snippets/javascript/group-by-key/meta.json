@@ -1,0 +1,14 @@
+{
+  "title": "Group by key",
+  "description": "Group by key code example for array utilities.",
+  "tags": [
+    "array",
+    "utilities",
+    "group",
+    "key"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

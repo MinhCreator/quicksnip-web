@@ -1,0 +1,13 @@
+{
+  "title": "Structured JSON Logging",
+  "description": "Structured JSON Logging code example for logging.",
+  "tags": [
+    "logging",
+    "structured",
+    "json"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

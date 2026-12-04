@@ -1,0 +1,17 @@
+{
+  "title": "Basic GET Handler",
+  "description": "Basic GET Handler code example for route handlers.",
+  "tags": [
+    "nextjs",
+    "route",
+    "handlers",
+    "get",
+    "handler"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "next"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Zod Schemas",
+  "description": "Zod Schemas code example for validation schemas.",
+  "tags": [
+    "express",
+    "validation",
+    "schemas",
+    "zod"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "zod"
+  ]
+}

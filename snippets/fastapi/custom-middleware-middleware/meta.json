@@ -1,0 +1,13 @@
+{
+  "title": "Custom Middleware — Middleware",
+  "description": "Custom Middleware — Middleware code example for custom middleware.",
+  "tags": [
+    "fastapi",
+    "custom",
+    "middleware"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

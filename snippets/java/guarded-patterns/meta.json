@@ -1,0 +1,12 @@
+{
+  "title": "Guarded Patterns",
+  "description": "Guarded Patterns code example for pattern matching.",
+  "tags": [
+    "matching",
+    "guarded"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

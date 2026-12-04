@@ -1,0 +1,13 @@
+{
+  "title": "State machine",
+  "description": "State machine code example for design patterns.",
+  "tags": [
+    "design",
+    "state",
+    "machine"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

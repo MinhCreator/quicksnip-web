@@ -1,0 +1,15 @@
+{
+  "title": "Route with Query Params",
+  "description": "Route with Query Params code example for routing patterns.",
+  "tags": [
+    "express",
+    "routing",
+    "route",
+    "query",
+    "params"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

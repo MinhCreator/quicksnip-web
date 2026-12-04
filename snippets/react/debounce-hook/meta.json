@@ -1,0 +1,15 @@
+{
+  "title": "Debounce hook",
+  "description": "Debounce hook code example for debounce hook.",
+  "tags": [
+    "react",
+    "debounce",
+    "hook"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

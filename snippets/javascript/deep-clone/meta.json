@@ -1,0 +1,14 @@
+{
+  "title": "Deep clone",
+  "description": "Deep clone code example for object utilities.",
+  "tags": [
+    "object",
+    "utilities",
+    "deep",
+    "clone"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

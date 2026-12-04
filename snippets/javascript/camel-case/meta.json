@@ -1,0 +1,14 @@
+{
+  "title": "Camel case",
+  "description": "Camel case code example for string utilities.",
+  "tags": [
+    "string",
+    "utilities",
+    "camel",
+    "case"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

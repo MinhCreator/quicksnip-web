@@ -1,0 +1,14 @@
+{
+  "title": "EventEmitter with generics",
+  "description": "EventEmitter with generics code example for event emitter.",
+  "tags": [
+    "event",
+    "emitter",
+    "eventemitter",
+    "generics"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

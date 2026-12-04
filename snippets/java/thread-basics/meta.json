@@ -1,0 +1,14 @@
+{
+  "title": "Thread Basics",
+  "description": "Thread Basics code example for concurrency & threading.",
+  "tags": [
+    "concurrency",
+    "threading",
+    "thread",
+    "basics"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Custom Permission Classes",
+  "description": "Custom Permission Classes code example for permissions.",
+  "tags": [
+    "django",
+    "permissions",
+    "custom",
+    "permission",
+    "classes"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

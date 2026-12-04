@@ -1,0 +1,16 @@
+{
+  "title": "Root Layout",
+  "description": "Root Layout code example for layouts.",
+  "tags": [
+    "nextjs",
+    "layouts",
+    "root",
+    "layout"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "next"
+  ]
+}

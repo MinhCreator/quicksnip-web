@@ -1,0 +1,15 @@
+{
+  "title": "Context Manager with Exception Handling",
+  "description": "Context Manager with Exception Handling code example for context managers.",
+  "tags": [
+    "context",
+    "managers",
+    "manager",
+    "exception",
+    "handling"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

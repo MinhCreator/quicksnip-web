@@ -1,0 +1,22 @@
+{
+  "title": "Production-Ready Express App",
+  "description": "Production-Ready Express App code example for basic server setup.",
+  "tags": [
+    "express",
+    "server",
+    "setup",
+    "production",
+    "ready",
+    "app"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "express",
+    "helmet",
+    "cors",
+    "morgan",
+    "compression"
+  ]
+}

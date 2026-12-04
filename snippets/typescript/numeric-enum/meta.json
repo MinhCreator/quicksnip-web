@@ -1,0 +1,14 @@
+{
+  "title": "Numeric enum",
+  "description": "Numeric enum code example for enums & const enums.",
+  "tags": [
+    "enums",
+    "const",
+    "numeric",
+    "enum"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

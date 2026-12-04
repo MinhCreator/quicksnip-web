@@ -1,0 +1,13 @@
+{
+  "title": "Logging proxy",
+  "description": "Logging proxy code example for proxy & reflect.",
+  "tags": [
+    "proxy",
+    "reflect",
+    "logging"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

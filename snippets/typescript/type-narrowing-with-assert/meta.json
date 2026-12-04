@@ -1,0 +1,15 @@
+{
+  "title": "Type narrowing with assert",
+  "description": "Type narrowing with assert code example for assertion functions.",
+  "tags": [
+    "assertion",
+    "functions",
+    "type",
+    "narrowing",
+    "assert"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

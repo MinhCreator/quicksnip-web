@@ -1,0 +1,13 @@
+{
+  "title": "Configuration — Config",
+  "description": "Configuration — Config code example for configuration.",
+  "tags": [
+    "fastapi",
+    "configuration",
+    "config"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

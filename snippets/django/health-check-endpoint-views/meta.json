@@ -1,0 +1,15 @@
+{
+  "title": "Health Check Endpoint — Views",
+  "description": "Health Check Endpoint — Views code example for health check endpoint.",
+  "tags": [
+    "django",
+    "health",
+    "check",
+    "endpoint",
+    "views"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

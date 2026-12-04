@@ -1,0 +1,14 @@
+{
+  "title": "Collectors to Map",
+  "description": "Collectors to Map code example for functional programming.",
+  "tags": [
+    "functional",
+    "programming",
+    "collectors",
+    "map"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

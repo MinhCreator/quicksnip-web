@@ -1,0 +1,18 @@
+{
+  "title": "Inline Change Handler",
+  "description": "Inline Change Handler code example for event handlers.",
+  "tags": [
+    "react",
+    "event",
+    "handlers",
+    "inline",
+    "change",
+    "handler"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

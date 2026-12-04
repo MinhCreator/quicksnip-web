@@ -1,0 +1,16 @@
+{
+  "title": "useIntersectionObserver",
+  "description": "useIntersectionObserver code example for custom hooks.",
+  "tags": [
+    "react",
+    "custom",
+    "hooks",
+    "useintersectionobserver"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

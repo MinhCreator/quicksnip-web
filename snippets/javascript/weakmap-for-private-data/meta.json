@@ -1,0 +1,16 @@
+{
+  "title": "WeakMap for private data",
+  "description": "WeakMap for private data code example for maps, sets & weak collections.",
+  "tags": [
+    "maps",
+    "sets",
+    "weak",
+    "collections",
+    "weakmap",
+    "private"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

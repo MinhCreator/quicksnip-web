@@ -1,0 +1,16 @@
+{
+  "title": "Dependency Injection with Service Layer — Dependencies",
+  "description": "Dependency Injection with Service Layer — Dependencies code example for dependency injection with service layer.",
+  "tags": [
+    "fastapi",
+    "dependency",
+    "injection",
+    "service",
+    "layer",
+    "dependencies"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

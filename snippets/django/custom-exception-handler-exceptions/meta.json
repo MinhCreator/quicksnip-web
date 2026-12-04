@@ -1,0 +1,15 @@
+{
+  "title": "Custom Exception Handler — Exceptions",
+  "description": "Custom Exception Handler — Exceptions code example for custom exception handler.",
+  "tags": [
+    "django",
+    "custom",
+    "exception",
+    "handler",
+    "exceptions"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Dataclass Inheritance",
+  "description": "Dataclass Inheritance code example for dataclasses.",
+  "tags": [
+    "dataclasses",
+    "dataclass",
+    "inheritance"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

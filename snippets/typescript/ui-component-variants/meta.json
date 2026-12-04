@@ -1,0 +1,15 @@
+{
+  "title": "UI Component variants",
+  "description": "UI Component variants code example for discriminated unions.",
+  "tags": [
+    "discriminated",
+    "unions",
+    "ui",
+    "component",
+    "variants"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

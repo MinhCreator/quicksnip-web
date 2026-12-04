@@ -1,0 +1,18 @@
+{
+  "title": "JWT Helpers",
+  "description": "JWT Helpers code example for authentication — jwt with access + refresh tokens.",
+  "tags": [
+    "express",
+    "authentication",
+    "jwt",
+    "access",
+    "refresh",
+    "tokens"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "jsonwebtoken"
+  ]
+}

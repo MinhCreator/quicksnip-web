@@ -1,0 +1,15 @@
+{
+  "title": "Toggle",
+  "description": "Toggle code example for usestate patterns.",
+  "tags": [
+    "react",
+    "usestate",
+    "toggle"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

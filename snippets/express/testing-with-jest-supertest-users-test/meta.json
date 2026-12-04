@@ -1,0 +1,19 @@
+{
+  "title": "Testing with Jest & Supertest — Users.Test",
+  "description": "Testing with Jest & Supertest — Users.Test code example for testing with jest & supertest.",
+  "tags": [
+    "express",
+    "testing",
+    "jest",
+    "supertest",
+    "users",
+    "test"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "supertest",
+    "mongoose"
+  ]
+}

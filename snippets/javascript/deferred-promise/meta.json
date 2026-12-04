@@ -1,0 +1,13 @@
+{
+  "title": "Deferred promise",
+  "description": "Deferred promise code example for async / promise patterns.",
+  "tags": [
+    "async",
+    "promise",
+    "deferred"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

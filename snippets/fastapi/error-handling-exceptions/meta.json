@@ -1,0 +1,14 @@
+{
+  "title": "Error Handling — Exceptions",
+  "description": "Error Handling — Exceptions code example for error handling.",
+  "tags": [
+    "fastapi",
+    "error",
+    "handling",
+    "exceptions"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Union to intersection",
+  "description": "Union to intersection code example for conditional types.",
+  "tags": [
+    "conditional",
+    "types",
+    "union",
+    "intersection"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

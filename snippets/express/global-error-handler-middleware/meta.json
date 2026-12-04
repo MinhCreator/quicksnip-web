@@ -1,0 +1,16 @@
+{
+  "title": "Global Error Handler Middleware",
+  "description": "Global Error Handler Middleware code example for error handling.",
+  "tags": [
+    "express",
+    "error",
+    "handling",
+    "global",
+    "handler",
+    "middleware"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

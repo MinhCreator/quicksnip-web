@@ -1,0 +1,14 @@
+{
+  "title": "Range generator",
+  "description": "Range generator code example for generators & iterators.",
+  "tags": [
+    "generators",
+    "iterators",
+    "range",
+    "generator"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

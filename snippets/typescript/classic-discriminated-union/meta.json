@@ -1,0 +1,14 @@
+{
+  "title": "Classic discriminated union",
+  "description": "Classic discriminated union code example for discriminated unions.",
+  "tags": [
+    "discriminated",
+    "unions",
+    "classic",
+    "union"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

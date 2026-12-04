@@ -1,0 +1,16 @@
+{
+  "title": "Set operations",
+  "description": "Set operations code example for maps, sets & weak collections.",
+  "tags": [
+    "maps",
+    "sets",
+    "weak",
+    "collections",
+    "set",
+    "operations"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

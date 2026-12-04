@@ -1,0 +1,13 @@
+{
+  "title": "Compose",
+  "description": "Compose code example for function utilities.",
+  "tags": [
+    "function",
+    "utilities",
+    "compose"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

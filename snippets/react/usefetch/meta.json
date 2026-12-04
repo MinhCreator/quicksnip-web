@@ -1,0 +1,16 @@
+{
+  "title": "useFetch",
+  "description": "useFetch code example for custom hooks.",
+  "tags": [
+    "react",
+    "custom",
+    "hooks",
+    "usefetch"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

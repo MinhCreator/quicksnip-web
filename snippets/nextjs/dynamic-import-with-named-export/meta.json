@@ -1,0 +1,16 @@
+{
+  "title": "Dynamic Import with Named Export",
+  "description": "Dynamic Import with Named Export code example for dynamic imports / code splitting.",
+  "tags": [
+    "nextjs",
+    "dynamic",
+    "imports",
+    "splitting",
+    "import",
+    "named"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

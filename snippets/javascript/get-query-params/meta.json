@@ -1,0 +1,15 @@
+{
+  "title": "Get query params",
+  "description": "Get query params code example for url & query string.",
+  "tags": [
+    "url",
+    "query",
+    "string",
+    "get",
+    "params"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

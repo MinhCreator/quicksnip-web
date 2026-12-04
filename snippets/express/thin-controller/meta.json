@@ -1,0 +1,13 @@
+{
+  "title": "Thin Controller",
+  "description": "Thin Controller code example for controller pattern.",
+  "tags": [
+    "express",
+    "controller",
+    "thin"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

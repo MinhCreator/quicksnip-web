@@ -1,0 +1,12 @@
+{
+  "title": "Serialization / Deserialization",
+  "description": "Serialization / Deserialization code example for serialization / deserialization.",
+  "tags": [
+    "serialization",
+    "deserialization"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

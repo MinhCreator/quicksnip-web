@@ -1,0 +1,13 @@
+{
+  "title": "Hello World",
+  "description": "Hello World code example for basic syntax.",
+  "tags": [
+    "syntax",
+    "hello",
+    "world"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

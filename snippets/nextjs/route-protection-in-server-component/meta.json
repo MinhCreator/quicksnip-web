@@ -1,0 +1,19 @@
+{
+  "title": "Route Protection in Server Component",
+  "description": "Route Protection in Server Component code example for authentication.",
+  "tags": [
+    "nextjs",
+    "authentication",
+    "route",
+    "protection",
+    "server",
+    "component"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "next-auth",
+    "next"
+  ]
+}

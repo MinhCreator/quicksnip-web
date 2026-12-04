@@ -1,0 +1,14 @@
+{
+  "title": "Fibonacci generator",
+  "description": "Fibonacci generator code example for generators & iterators.",
+  "tags": [
+    "generators",
+    "iterators",
+    "fibonacci",
+    "generator"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Concurrent with limit",
+  "description": "Concurrent with limit code example for async / promise patterns.",
+  "tags": [
+    "async",
+    "promise",
+    "concurrent",
+    "limit"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

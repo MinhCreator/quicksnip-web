@@ -1,0 +1,14 @@
+{
+  "title": "Rate Limiting — Rate_Limit",
+  "description": "Rate Limiting — Rate_Limit code example for rate limiting.",
+  "tags": [
+    "fastapi",
+    "rate",
+    "limiting",
+    "limit"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

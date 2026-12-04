@@ -1,0 +1,14 @@
+{
+  "title": "Frozen (Immutable) Dataclass",
+  "description": "Frozen (Immutable) Dataclass code example for dataclasses.",
+  "tags": [
+    "dataclasses",
+    "frozen",
+    "immutable",
+    "dataclass"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

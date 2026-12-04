@@ -1,0 +1,15 @@
+{
+  "title": "Management Commands for Data — Seed_Data",
+  "description": "Management Commands for Data — Seed_Data code example for management commands for data.",
+  "tags": [
+    "django",
+    "management",
+    "commands",
+    "data",
+    "seed"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

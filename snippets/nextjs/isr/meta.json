@@ -1,0 +1,12 @@
+{
+  "title": "ISR",
+  "description": "ISR code example for isr.",
+  "tags": [
+    "nextjs",
+    "isr"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

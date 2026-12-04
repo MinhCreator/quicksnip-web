@@ -1,0 +1,13 @@
+{
+  "title": "Debounce",
+  "description": "Debounce code example for function utilities.",
+  "tags": [
+    "function",
+    "utilities",
+    "debounce"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

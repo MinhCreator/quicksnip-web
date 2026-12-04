@@ -1,0 +1,14 @@
+{
+  "title": "Typed EventEmitter",
+  "description": "Typed EventEmitter code example for event emitter.",
+  "tags": [
+    "event",
+    "emitter",
+    "typed",
+    "eventemitter"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

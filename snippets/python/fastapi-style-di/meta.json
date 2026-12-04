@@ -1,0 +1,15 @@
+{
+  "title": "FastAPI-Style DI",
+  "description": "FastAPI-Style DI code example for dependency injection.",
+  "tags": [
+    "dependency",
+    "injection",
+    "fastapi",
+    "style",
+    "di"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

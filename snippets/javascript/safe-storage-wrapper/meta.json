@@ -1,0 +1,13 @@
+{
+  "title": "Safe storage wrapper",
+  "description": "Safe storage wrapper code example for storage.",
+  "tags": [
+    "storage",
+    "safe",
+    "wrapper"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

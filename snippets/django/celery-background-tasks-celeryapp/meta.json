@@ -1,0 +1,15 @@
+{
+  "title": "Celery Background Tasks — Celery_App",
+  "description": "Celery Background Tasks — Celery_App code example for celery background tasks.",
+  "tags": [
+    "django",
+    "celery",
+    "background",
+    "tasks",
+    "app"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

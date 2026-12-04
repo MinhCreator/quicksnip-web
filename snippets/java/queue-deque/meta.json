@@ -1,0 +1,14 @@
+{
+  "title": "Queue & Deque",
+  "description": "Queue & Deque code example for collections & streams.",
+  "tags": [
+    "collections",
+    "streams",
+    "queue",
+    "deque"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

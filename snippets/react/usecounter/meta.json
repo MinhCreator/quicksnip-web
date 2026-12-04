@@ -1,0 +1,16 @@
+{
+  "title": "useCounter",
+  "description": "useCounter code example for custom hooks.",
+  "tags": [
+    "react",
+    "custom",
+    "hooks",
+    "usecounter"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "title": "useEffect with Timer",
+  "description": "useEffect with Timer code example for useeffect patterns.",
+  "tags": [
+    "react",
+    "useeffect",
+    "timer"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

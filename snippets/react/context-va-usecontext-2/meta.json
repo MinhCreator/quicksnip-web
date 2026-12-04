@@ -1,0 +1,13 @@
+{
+  "title": "Context và useContext",
+  "description": "useContext hook có thể xóa render props pattern này, tuy nhiên, để có thể consume context trong bất kỳ function component nào:",
+  "tags": [
+    "react",
+    "context",
+    "usecontext"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

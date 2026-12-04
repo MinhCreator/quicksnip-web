@@ -1,0 +1,16 @@
+{
+  "title": "List with useDeferredValue",
+  "description": "List with useDeferredValue code example for list rendering.",
+  "tags": [
+    "react",
+    "list",
+    "rendering",
+    "usedeferredvalue"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

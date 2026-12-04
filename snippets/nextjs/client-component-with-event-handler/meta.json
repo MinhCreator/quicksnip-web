@@ -1,0 +1,16 @@
+{
+  "title": "Client Component with Event Handler",
+  "description": "Client Component with Event Handler code example for client components.",
+  "tags": [
+    "nextjs",
+    "client",
+    "components",
+    "component",
+    "event",
+    "handler"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

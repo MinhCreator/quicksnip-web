@@ -1,0 +1,16 @@
+{
+  "title": "Download file as blob",
+  "description": "Download file as blob code example for fetch api & http.",
+  "tags": [
+    "fetch",
+    "api",
+    "http",
+    "download",
+    "file",
+    "as"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

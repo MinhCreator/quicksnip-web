@@ -1,0 +1,12 @@
+{
+  "title": "Singleton",
+  "description": "Singleton code example for design patterns.",
+  "tags": [
+    "design",
+    "singleton"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

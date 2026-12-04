@@ -1,0 +1,17 @@
+{
+  "title": "Cấu trúc cho một component React cơ bản",
+  "description": "Cấu trúc cho một component React cơ bản:",
+  "tags": [
+    "react",
+    "component",
+    "prop",
+    "tr",
+    "cho"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

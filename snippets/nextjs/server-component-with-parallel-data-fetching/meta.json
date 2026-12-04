@@ -1,0 +1,16 @@
+{
+  "title": "Server Component with Parallel Data Fetching",
+  "description": "Server Component with Parallel Data Fetching code example for server components.",
+  "tags": [
+    "nextjs",
+    "server",
+    "components",
+    "component",
+    "parallel",
+    "data"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

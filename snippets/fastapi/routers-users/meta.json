@@ -1,0 +1,13 @@
+{
+  "title": "Routers — Users",
+  "description": "Routers — Users code example for routers.",
+  "tags": [
+    "fastapi",
+    "routers",
+    "users"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

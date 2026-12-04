@@ -1,0 +1,16 @@
+{
+  "title": "useState chấp nhận các value primitive hay object để quản lý state",
+  "description": "useState chấp nhận các value primitive hay object để quản lý state:",
+  "tags": [
+    "react",
+    "state",
+    "usestate",
+    "ch",
+    "nh",
+    "value"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

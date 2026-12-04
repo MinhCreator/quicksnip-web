@@ -1,0 +1,15 @@
+{
+  "title": "Generic type inference from arguments",
+  "description": "Generic type inference from arguments code example for generics.",
+  "tags": [
+    "generics",
+    "generic",
+    "type",
+    "inference",
+    "arguments"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

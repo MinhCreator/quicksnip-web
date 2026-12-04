@@ -1,0 +1,14 @@
+{
+  "title": "Safe setInterval",
+  "description": "Safe setInterval code example for timers & intervals.",
+  "tags": [
+    "timers",
+    "intervals",
+    "safe",
+    "setinterval"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

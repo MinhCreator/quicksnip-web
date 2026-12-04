@@ -1,0 +1,14 @@
+{
+  "title": "Redis Caching — Cache",
+  "description": "Redis Caching — Cache code example for redis caching.",
+  "tags": [
+    "fastapi",
+    "redis",
+    "caching",
+    "cache"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

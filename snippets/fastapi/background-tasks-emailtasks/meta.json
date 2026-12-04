@@ -1,0 +1,14 @@
+{
+  "title": "Background Tasks — Email_Tasks",
+  "description": "Background Tasks — Email_Tasks code example for background tasks.",
+  "tags": [
+    "fastapi",
+    "background",
+    "tasks",
+    "email"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Rate Limiting",
+  "description": "Rate Limiting code example for middleware patterns.",
+  "tags": [
+    "express",
+    "middleware",
+    "rate",
+    "limiting"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "express-rate-limit"
+  ]
+}

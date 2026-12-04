@@ -1,0 +1,14 @@
+{
+  "title": "useOptimistic",
+  "description": "useOptimistic code example for useoptimistic.",
+  "tags": [
+    "react",
+    "useoptimistic"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Pydantic Schemas — User",
+  "description": "Pydantic Schemas — User code example for pydantic schemas.",
+  "tags": [
+    "fastapi",
+    "pydantic",
+    "schemas",
+    "user"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

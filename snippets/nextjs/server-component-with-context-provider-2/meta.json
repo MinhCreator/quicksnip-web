@@ -1,0 +1,16 @@
+{
+  "title": "Server Component with context provider",
+  "description": "Server Component with context provider code example for server + client composition pattern.",
+  "tags": [
+    "nextjs",
+    "server",
+    "client",
+    "composition",
+    "component",
+    "context"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

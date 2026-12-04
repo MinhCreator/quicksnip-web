@@ -1,0 +1,15 @@
+{
+  "title": "Mocking External Services",
+  "description": "Mocking External Services code example for testing with pytest.",
+  "tags": [
+    "testing",
+    "pytest",
+    "mocking",
+    "external",
+    "services"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

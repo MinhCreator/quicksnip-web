@@ -1,0 +1,16 @@
+{
+  "title": "LRU Cache using Map",
+  "description": "LRU Cache using Map code example for maps, sets & weak collections.",
+  "tags": [
+    "maps",
+    "sets",
+    "weak",
+    "collections",
+    "lru",
+    "cache"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

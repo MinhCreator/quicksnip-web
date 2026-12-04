@@ -1,0 +1,16 @@
+{
+  "title": "Const object as enum alternative",
+  "description": "Const object as enum alternative code example for enums & const enums.",
+  "tags": [
+    "enums",
+    "const",
+    "object",
+    "as",
+    "enum",
+    "alternative"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

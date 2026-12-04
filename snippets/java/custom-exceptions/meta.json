@@ -1,0 +1,14 @@
+{
+  "title": "Custom Exceptions",
+  "description": "Custom Exceptions code example for exception handling.",
+  "tags": [
+    "exception",
+    "handling",
+    "custom",
+    "exceptions"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Omit keys",
+  "description": "Omit keys code example for object utilities.",
+  "tags": [
+    "object",
+    "utilities",
+    "omit",
+    "keys"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

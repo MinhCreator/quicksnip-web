@@ -1,0 +1,16 @@
+{
+  "title": "Router Setup",
+  "description": "Router Setup code example for routing patterns.",
+  "tags": [
+    "express",
+    "routing",
+    "router",
+    "setup"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "express"
+  ]
+}

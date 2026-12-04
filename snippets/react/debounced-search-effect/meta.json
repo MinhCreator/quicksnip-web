@@ -1,0 +1,17 @@
+{
+  "title": "Debounced Search Effect",
+  "description": "Debounced Search Effect code example for useeffect patterns.",
+  "tags": [
+    "react",
+    "useeffect",
+    "debounced",
+    "search",
+    "effect"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

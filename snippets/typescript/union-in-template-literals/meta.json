@@ -1,0 +1,15 @@
+{
+  "title": "Union in template literals",
+  "description": "Union in template literals code example for template literal types.",
+  "tags": [
+    "template",
+    "literal",
+    "types",
+    "union",
+    "literals"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

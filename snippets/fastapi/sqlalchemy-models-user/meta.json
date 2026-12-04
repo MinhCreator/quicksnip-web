@@ -1,0 +1,14 @@
+{
+  "title": "SQLAlchemy Models — User",
+  "description": "SQLAlchemy Models — User code example for sqlalchemy models.",
+  "tags": [
+    "fastapi",
+    "sqlalchemy",
+    "models",
+    "user"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

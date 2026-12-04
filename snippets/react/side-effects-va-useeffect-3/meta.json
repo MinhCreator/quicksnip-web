@@ -1,0 +1,14 @@
+{
+  "title": "Side effects và useEffect",
+  "description": "useEffect cho phép chúng ta thực hiện các effect với các mảng dependencies. Mảng dependencies là argument thứ hai, nếu có một trong những giá trị trong mảng thay đổi, thì effect function sẽ chạy lại.",
+  "tags": [
+    "react",
+    "side",
+    "effects",
+    "useeffect"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

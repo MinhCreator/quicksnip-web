@@ -1,0 +1,16 @@
+{
+  "title": "Enum-like const objects with template literals",
+  "description": "Enum-like const objects with template literals code example for template literal types.",
+  "tags": [
+    "template",
+    "literal",
+    "types",
+    "enum",
+    "like",
+    "const"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Semaphore",
+  "description": "Semaphore code example for async patterns.",
+  "tags": [
+    "async",
+    "semaphore"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

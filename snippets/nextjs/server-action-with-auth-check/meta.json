@@ -1,0 +1,19 @@
+{
+  "title": "Server Action with Auth Check",
+  "description": "Server Action with Auth Check code example for server actions.",
+  "tags": [
+    "nextjs",
+    "server",
+    "actions",
+    "action",
+    "auth",
+    "check"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "next-auth",
+    "next"
+  ]
+}

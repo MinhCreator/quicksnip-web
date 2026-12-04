@@ -1,0 +1,14 @@
+{
+  "title": "generateStaticParams",
+  "description": "generateStaticParams code example for dynamic routes.",
+  "tags": [
+    "nextjs",
+    "dynamic",
+    "routes",
+    "generatestaticparams"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

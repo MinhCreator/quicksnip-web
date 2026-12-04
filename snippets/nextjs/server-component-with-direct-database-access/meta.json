@@ -1,0 +1,16 @@
+{
+  "title": "Server Component with Direct Database Access",
+  "description": "Server Component with Direct Database Access code example for server components.",
+  "tags": [
+    "nextjs",
+    "server",
+    "components",
+    "component",
+    "direct",
+    "database"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

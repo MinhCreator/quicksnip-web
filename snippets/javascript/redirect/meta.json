@@ -1,0 +1,14 @@
+{
+  "title": "Redirect",
+  "description": "Redirect code example for url & query string.",
+  "tags": [
+    "url",
+    "query",
+    "string",
+    "redirect"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

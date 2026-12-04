@@ -1,0 +1,16 @@
+{
+  "title": "Testing — Api.Test",
+  "description": "Testing — Api.Test code example for testing.",
+  "tags": [
+    "nextjs",
+    "testing",
+    "api",
+    "test"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "next"
+  ]
+}

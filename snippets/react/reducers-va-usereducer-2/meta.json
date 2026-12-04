@@ -1,0 +1,13 @@
+{
+  "title": "Reducers và useReducer",
+  "description": "Reducers và useReducer code example for reducers và usereducer.",
+  "tags": [
+    "react",
+    "reducers",
+    "usereducer"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

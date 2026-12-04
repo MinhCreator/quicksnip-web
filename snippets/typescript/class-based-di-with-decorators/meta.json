@@ -1,0 +1,16 @@
+{
+  "title": "Class-based DI with decorators",
+  "description": "Class-based DI with decorators code example for dependency injection.",
+  "tags": [
+    "dependency",
+    "injection",
+    "class",
+    "based",
+    "di",
+    "decorators"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Basic Server Component with Data Fetching",
+  "description": "Basic Server Component with Data Fetching code example for server components.",
+  "tags": [
+    "nextjs",
+    "server",
+    "components",
+    "component",
+    "data",
+    "fetching"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

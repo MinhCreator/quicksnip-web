@@ -1,0 +1,15 @@
+{
+  "title": "typeof guard",
+  "description": "typeof guard code example for type guards & narrowing.",
+  "tags": [
+    "type",
+    "guards",
+    "narrowing",
+    "typeof",
+    "guard"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

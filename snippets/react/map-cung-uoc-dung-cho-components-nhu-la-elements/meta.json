@@ -1,0 +1,16 @@
+{
+  "title": ".map() cũng được dùng cho components như là elements",
+  "description": ".map() cũng được dùng cho components như là elements:",
+  "tags": [
+    "react",
+    "list",
+    "key",
+    "map",
+    "ng",
+    "cho"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Protocol",
+  "description": "Protocol code example for type hints.",
+  "tags": [
+    "type",
+    "hints",
+    "protocol"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

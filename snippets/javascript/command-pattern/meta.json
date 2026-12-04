@@ -1,0 +1,12 @@
+{
+  "title": "Command pattern",
+  "description": "Command pattern code example for design patterns.",
+  "tags": [
+    "design",
+    "command"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

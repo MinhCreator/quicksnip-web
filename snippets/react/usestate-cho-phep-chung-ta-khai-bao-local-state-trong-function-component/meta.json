@@ -1,0 +1,18 @@
+{
+  "title": "useState cho phép chúng ta khai báo local state trong Function Component",
+  "description": "useState cho phép chúng ta khai báo local state trong Function Component:",
+  "tags": [
+    "react",
+    "state",
+    "usestate",
+    "cho",
+    "ph",
+    "ch"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

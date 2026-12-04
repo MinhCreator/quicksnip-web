@@ -1,0 +1,15 @@
+{
+  "title": "Covariant Return Types",
+  "description": "Covariant Return Types code example for oop — polymorphism.",
+  "tags": [
+    "oop",
+    "polymorphism",
+    "covariant",
+    "return",
+    "types"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

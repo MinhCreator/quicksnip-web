@@ -1,0 +1,15 @@
+{
+  "title": "Custom type guard",
+  "description": "Custom type guard code example for type guards & narrowing.",
+  "tags": [
+    "type",
+    "guards",
+    "narrowing",
+    "custom",
+    "guard"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

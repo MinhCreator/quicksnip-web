@@ -1,0 +1,14 @@
+{
+  "title": "Structured Logging with Extra Fields",
+  "description": "Structured Logging with Extra Fields code example for logging.",
+  "tags": [
+    "logging",
+    "structured",
+    "extra",
+    "fields"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

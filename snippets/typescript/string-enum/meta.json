@@ -1,0 +1,14 @@
+{
+  "title": "String enum",
+  "description": "String enum code example for enums & const enums.",
+  "tags": [
+    "enums",
+    "const",
+    "string",
+    "enum"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

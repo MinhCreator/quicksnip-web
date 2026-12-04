@@ -1,0 +1,14 @@
+{
+  "title": "forwardRef",
+  "description": "forwardRef code example for forwardref.",
+  "tags": [
+    "react",
+    "forwardref"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

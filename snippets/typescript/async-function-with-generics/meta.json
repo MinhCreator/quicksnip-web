@@ -1,0 +1,15 @@
+{
+  "title": "Async function with generics",
+  "description": "Async function with generics code example for functions & overloads.",
+  "tags": [
+    "functions",
+    "overloads",
+    "async",
+    "function",
+    "generics"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

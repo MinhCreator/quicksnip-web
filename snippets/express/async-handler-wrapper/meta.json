@@ -1,0 +1,16 @@
+{
+  "title": "Async Handler Wrapper",
+  "description": "Async Handler Wrapper code example for error handling.",
+  "tags": [
+    "express",
+    "error",
+    "handling",
+    "async",
+    "handler",
+    "wrapper"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Application Factory — Main",
+  "description": "Application Factory — Main code example for application factory.",
+  "tags": [
+    "fastapi",
+    "application",
+    "factory",
+    "main"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

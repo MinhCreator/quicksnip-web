@@ -1,0 +1,15 @@
+{
+  "title": "Validate phone number",
+  "description": "Validate phone number code example for regular expressions.",
+  "tags": [
+    "regular",
+    "expressions",
+    "validate",
+    "phone",
+    "number"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

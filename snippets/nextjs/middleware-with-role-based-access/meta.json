@@ -1,0 +1,18 @@
+{
+  "title": "Middleware with Role-Based Access",
+  "description": "Middleware with Role-Based Access code example for middleware.",
+  "tags": [
+    "nextjs",
+    "middleware",
+    "role",
+    "based",
+    "access"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "next",
+    "jose"
+  ]
+}

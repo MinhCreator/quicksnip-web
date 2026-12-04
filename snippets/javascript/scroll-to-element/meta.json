@@ -1,0 +1,14 @@
+{
+  "title": "Scroll to element",
+  "description": "Scroll to element code example for dom manipulation.",
+  "tags": [
+    "dom",
+    "manipulation",
+    "scroll",
+    "element"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

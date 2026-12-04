@@ -1,0 +1,15 @@
+{
+  "title": "Paginated API generator",
+  "description": "Paginated API generator code example for generators & iterators.",
+  "tags": [
+    "generators",
+    "iterators",
+    "paginated",
+    "api",
+    "generator"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

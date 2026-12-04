@@ -1,0 +1,16 @@
+{
+  "title": "Dynamic Imports / Code Splitting",
+  "description": "Dynamic Imports / Code Splitting code example for dynamic imports / code splitting.",
+  "tags": [
+    "nextjs",
+    "dynamic",
+    "imports",
+    "splitting"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "next"
+  ]
+}

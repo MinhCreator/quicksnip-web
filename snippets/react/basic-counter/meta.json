@@ -1,0 +1,15 @@
+{
+  "title": "Basic Counter",
+  "description": "Basic Counter code example for usestate patterns.",
+  "tags": [
+    "react",
+    "usestate",
+    "counter"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

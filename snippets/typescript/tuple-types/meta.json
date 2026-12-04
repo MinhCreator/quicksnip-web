@@ -1,0 +1,13 @@
+{
+  "title": "Tuple types",
+  "description": "Tuple types code example for basic types & interfaces.",
+  "tags": [
+    "types",
+    "interfaces",
+    "tuple"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Generator for Lazy Evaluation",
+  "description": "Generator for Lazy Evaluation code example for generators and iterators.",
+  "tags": [
+    "generators",
+    "iterators",
+    "generator",
+    "lazy",
+    "evaluation"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

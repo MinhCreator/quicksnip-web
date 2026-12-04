@@ -1,0 +1,14 @@
+{
+  "title": "Result type",
+  "description": "Result type code example for error handling.",
+  "tags": [
+    "error",
+    "handling",
+    "result",
+    "type"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

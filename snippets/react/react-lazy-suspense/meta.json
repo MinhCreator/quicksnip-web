@@ -1,0 +1,15 @@
+{
+  "title": "React.lazy + Suspense",
+  "description": "React.lazy + Suspense code example for react.lazy + suspense.",
+  "tags": [
+    "react",
+    "lazy",
+    "suspense"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Generic Result type",
+  "description": "Generic Result type code example for result / either type.",
+  "tags": [
+    "result",
+    "either",
+    "type",
+    "generic"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

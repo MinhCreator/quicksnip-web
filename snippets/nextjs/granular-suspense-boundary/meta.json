@@ -1,0 +1,18 @@
+{
+  "title": "Granular Suspense Boundary",
+  "description": "Granular Suspense Boundary code example for loading & error ui.",
+  "tags": [
+    "nextjs",
+    "loading",
+    "error",
+    "ui",
+    "granular",
+    "suspense"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

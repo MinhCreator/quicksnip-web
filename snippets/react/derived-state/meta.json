@@ -1,0 +1,16 @@
+{
+  "title": "Derived State",
+  "description": "Derived State code example for usestate patterns.",
+  "tags": [
+    "react",
+    "usestate",
+    "derived",
+    "state"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

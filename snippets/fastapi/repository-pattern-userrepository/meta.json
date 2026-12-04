@@ -1,0 +1,13 @@
+{
+  "title": "Repository Pattern — User_Repository",
+  "description": "Repository Pattern — User_Repository code example for repository pattern.",
+  "tags": [
+    "fastapi",
+    "repository",
+    "user"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

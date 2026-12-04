@@ -1,0 +1,14 @@
+{
+  "title": "Multi-catch",
+  "description": "Multi-catch code example for exception handling.",
+  "tags": [
+    "exception",
+    "handling",
+    "multi",
+    "catch"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

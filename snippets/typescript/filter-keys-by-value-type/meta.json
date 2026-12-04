@@ -1,0 +1,16 @@
+{
+  "title": "Filter keys by value type",
+  "description": "Filter keys by value type code example for mapped types.",
+  "tags": [
+    "mapped",
+    "types",
+    "filter",
+    "keys",
+    "value",
+    "type"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

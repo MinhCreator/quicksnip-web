@@ -1,0 +1,14 @@
+{
+  "title": "Clean Controller with asyncHandler",
+  "description": "Clean Controller with asyncHandler code example for controller pattern.",
+  "tags": [
+    "express",
+    "controller",
+    "clean",
+    "asynchandler"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Constructor Injection",
+  "description": "Constructor Injection code example for dependency injection.",
+  "tags": [
+    "dependency",
+    "injection",
+    "constructor"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

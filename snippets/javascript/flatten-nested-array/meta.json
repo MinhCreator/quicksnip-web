@@ -1,0 +1,14 @@
+{
+  "title": "Flatten nested array",
+  "description": "Flatten nested array code example for array utilities.",
+  "tags": [
+    "array",
+    "utilities",
+    "flatten",
+    "nested"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

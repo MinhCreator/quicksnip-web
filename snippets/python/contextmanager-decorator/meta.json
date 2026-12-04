@@ -1,0 +1,14 @@
+{
+  "title": "contextmanager Decorator",
+  "description": "contextmanager Decorator code example for context managers.",
+  "tags": [
+    "context",
+    "managers",
+    "contextmanager",
+    "decorator"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

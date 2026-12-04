@@ -1,0 +1,13 @@
+{
+  "title": "Testing — Tests",
+  "description": "Testing — Tests code example for testing.",
+  "tags": [
+    "django",
+    "testing",
+    "tests"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

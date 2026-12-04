@@ -1,0 +1,16 @@
+{
+  "title": "Uppercase / Lowercase / Capitalize / Uncapitalize",
+  "description": "Uppercase / Lowercase / Capitalize / Uncapitalize code example for utility types.",
+  "tags": [
+    "utility",
+    "types",
+    "uppercase",
+    "lowercase",
+    "capitalize",
+    "uncapitalize"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

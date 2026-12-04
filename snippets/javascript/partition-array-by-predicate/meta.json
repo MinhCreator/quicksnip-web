@@ -1,0 +1,14 @@
+{
+  "title": "Partition array by predicate",
+  "description": "Partition array by predicate code example for array utilities.",
+  "tags": [
+    "array",
+    "utilities",
+    "partition",
+    "predicate"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

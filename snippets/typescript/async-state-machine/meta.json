@@ -1,0 +1,15 @@
+{
+  "title": "Async state machine",
+  "description": "Async state machine code example for discriminated unions.",
+  "tags": [
+    "discriminated",
+    "unions",
+    "async",
+    "state",
+    "machine"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

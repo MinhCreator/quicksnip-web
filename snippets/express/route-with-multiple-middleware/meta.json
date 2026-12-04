@@ -1,0 +1,15 @@
+{
+  "title": "Route with Multiple Middleware",
+  "description": "Route with Multiple Middleware code example for routing patterns.",
+  "tags": [
+    "express",
+    "routing",
+    "route",
+    "multiple",
+    "middleware"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

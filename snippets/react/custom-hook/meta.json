@@ -1,0 +1,15 @@
+{
+  "title": "Custom hook",
+  "description": "Custom hook code example for custom hook.",
+  "tags": [
+    "react",
+    "custom",
+    "hook"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

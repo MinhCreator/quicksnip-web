@@ -1,0 +1,14 @@
+{
+  "title": "Random integer",
+  "description": "Random integer code example for number utilities.",
+  "tags": [
+    "number",
+    "utilities",
+    "random",
+    "integer"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

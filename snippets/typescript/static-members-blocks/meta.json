@@ -1,0 +1,15 @@
+{
+  "title": "Static members & blocks",
+  "description": "Static members & blocks code example for classes & mixins.",
+  "tags": [
+    "classes",
+    "mixins",
+    "static",
+    "members",
+    "blocks"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

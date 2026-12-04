@@ -1,0 +1,17 @@
+{
+  "title": "Environment Config — Env",
+  "description": "Environment Config — Env code example for environment config.",
+  "tags": [
+    "express",
+    "environment",
+    "config",
+    "env"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "path",
+    "dotenv"
+  ]
+}

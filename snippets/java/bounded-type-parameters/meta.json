@@ -1,0 +1,14 @@
+{
+  "title": "Bounded Type Parameters",
+  "description": "Bounded Type Parameters code example for generics.",
+  "tags": [
+    "generics",
+    "bounded",
+    "type",
+    "parameters"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

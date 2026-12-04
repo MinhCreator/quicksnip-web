@@ -1,0 +1,14 @@
+{
+  "title": "Duration & Period",
+  "description": "Duration & Period code example for date & time.",
+  "tags": [
+    "date",
+    "time",
+    "duration",
+    "period"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Truncate",
+  "description": "Truncate code example for string utilities.",
+  "tags": [
+    "string",
+    "utilities",
+    "truncate"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

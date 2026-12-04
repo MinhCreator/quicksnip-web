@@ -1,0 +1,16 @@
+{
+  "title": "Fetch with Caching Options",
+  "description": "Fetch with Caching Options code example for data fetching patterns.",
+  "tags": [
+    "nextjs",
+    "data",
+    "fetching",
+    "fetch",
+    "caching",
+    "options"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Generic builder with type safety",
+  "description": "Generic builder with type safety code example for builder pattern.",
+  "tags": [
+    "builder",
+    "generic",
+    "type",
+    "safety"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

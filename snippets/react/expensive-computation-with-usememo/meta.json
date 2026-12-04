@@ -1,0 +1,17 @@
+{
+  "title": "Expensive Computation with useMemo",
+  "description": "Expensive Computation with useMemo code example for usememo & usecallback.",
+  "tags": [
+    "react",
+    "usememo",
+    "usecallback",
+    "expensive",
+    "computation"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

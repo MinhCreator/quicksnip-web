@@ -1,0 +1,15 @@
+{
+  "title": "Assertion function",
+  "description": "Assertion function code example for type guards & narrowing.",
+  "tags": [
+    "type",
+    "guards",
+    "narrowing",
+    "assertion",
+    "function"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

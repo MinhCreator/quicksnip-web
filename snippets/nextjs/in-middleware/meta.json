@@ -1,0 +1,13 @@
+{
+  "title": "In middleware",
+  "description": "In middleware code example for redirects.",
+  "tags": [
+    "nextjs",
+    "redirects",
+    "middleware"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

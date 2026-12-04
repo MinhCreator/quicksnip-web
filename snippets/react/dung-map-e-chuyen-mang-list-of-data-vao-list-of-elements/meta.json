@@ -1,0 +1,16 @@
+{
+  "title": "Dùng .map() để chuyển mảng list of data vào list of elements",
+  "description": "Dùng .map() để chuyển mảng list of data vào list of elements:",
+  "tags": [
+    "react",
+    "list",
+    "key",
+    "ng",
+    "map",
+    "chuy"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

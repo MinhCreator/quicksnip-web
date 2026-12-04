@@ -1,0 +1,13 @@
+{
+  "title": "TTL Cache",
+  "description": "TTL Cache code example for performance patterns.",
+  "tags": [
+    "performance",
+    "ttl",
+    "cache"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

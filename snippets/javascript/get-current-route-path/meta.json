@@ -1,0 +1,16 @@
+{
+  "title": "Get current route path",
+  "description": "Get current route path code example for url & query string.",
+  "tags": [
+    "url",
+    "query",
+    "string",
+    "get",
+    "current",
+    "route"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

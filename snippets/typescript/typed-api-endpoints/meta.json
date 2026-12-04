@@ -1,0 +1,14 @@
+{
+  "title": "Typed API endpoints",
+  "description": "Typed API endpoints code example for api client patterns.",
+  "tags": [
+    "api",
+    "client",
+    "typed",
+    "endpoints"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

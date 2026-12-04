@@ -1,0 +1,15 @@
+{
+  "title": "React Router Setup",
+  "description": "React Router Setup code example for react router setup.",
+  "tags": [
+    "react",
+    "router",
+    "setup"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react-router-dom"
+  ]
+}

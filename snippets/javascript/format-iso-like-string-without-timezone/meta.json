@@ -1,0 +1,16 @@
+{
+  "title": "Format ISO-like string without timezone",
+  "description": "Format ISO-like string without timezone code example for date & time.",
+  "tags": [
+    "date",
+    "time",
+    "format",
+    "iso",
+    "like",
+    "string"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

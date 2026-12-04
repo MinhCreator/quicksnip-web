@@ -1,0 +1,14 @@
+{
+  "title": "Kebab case",
+  "description": "Kebab case code example for string utilities.",
+  "tags": [
+    "string",
+    "utilities",
+    "kebab",
+    "case"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

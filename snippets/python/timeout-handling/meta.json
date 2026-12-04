@@ -1,0 +1,14 @@
+{
+  "title": "Timeout Handling",
+  "description": "Timeout Handling code example for async/await patterns.",
+  "tags": [
+    "async",
+    "await",
+    "timeout",
+    "handling"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

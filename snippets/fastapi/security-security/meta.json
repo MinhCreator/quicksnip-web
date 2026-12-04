@@ -1,0 +1,12 @@
+{
+  "title": "Security — Security",
+  "description": "Security — Security code example for security.",
+  "tags": [
+    "fastapi",
+    "security"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

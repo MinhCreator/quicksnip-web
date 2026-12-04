@@ -1,0 +1,15 @@
+{
+  "title": "Strip HTML tags",
+  "description": "Strip HTML tags code example for string utilities.",
+  "tags": [
+    "string",
+    "utilities",
+    "strip",
+    "html",
+    "tags"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

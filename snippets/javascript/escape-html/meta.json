@@ -1,0 +1,14 @@
+{
+  "title": "Escape HTML",
+  "description": "Escape HTML code example for string utilities.",
+  "tags": [
+    "string",
+    "utilities",
+    "escape",
+    "html"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Ghi chú: Bất kỳ hook trong phần này được lấy từ React package và có thể import riêng lẻ",
+  "description": "Ghi chú: Bất kỳ hook trong phần này được lấy từ React package và có thể import riêng lẻ.",
+  "tags": [
+    "react",
+    "state",
+    "usestate",
+    "ghi",
+    "ch",
+    "hook"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

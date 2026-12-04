@@ -1,0 +1,17 @@
+{
+  "title": "Logging with Winston — Logger",
+  "description": "Logging with Winston — Logger code example for logging with winston.",
+  "tags": [
+    "express",
+    "logging",
+    "winston",
+    "logger"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "winston",
+    "path"
+  ]
+}

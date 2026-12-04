@@ -1,0 +1,13 @@
+{
+  "title": "Lazy Singleton",
+  "description": "Lazy Singleton code example for oop — singleton.",
+  "tags": [
+    "oop",
+    "singleton",
+    "lazy"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Trim whitespace",
+  "description": "Trim whitespace code example for regular expressions.",
+  "tags": [
+    "regular",
+    "expressions",
+    "trim",
+    "whitespace"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,13 @@
+{
+  "title": "On ready",
+  "description": "On ready code example for event handling.",
+  "tags": [
+    "event",
+    "handling",
+    "ready"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

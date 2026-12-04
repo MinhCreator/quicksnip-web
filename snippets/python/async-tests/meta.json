@@ -1,0 +1,14 @@
+{
+  "title": "Async Tests",
+  "description": "Async Tests code example for testing with pytest.",
+  "tags": [
+    "testing",
+    "pytest",
+    "async",
+    "tests"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

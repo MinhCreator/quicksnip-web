@@ -1,0 +1,13 @@
+{
+  "title": "TaskGroup",
+  "description": "TaskGroup code example for async/await patterns.",
+  "tags": [
+    "async",
+    "await",
+    "taskgroup"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

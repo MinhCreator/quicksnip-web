@@ -1,0 +1,14 @@
+{
+  "title": "Class validator pattern",
+  "description": "Class validator pattern code example for classes & mixins.",
+  "tags": [
+    "classes",
+    "mixins",
+    "class",
+    "validator"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

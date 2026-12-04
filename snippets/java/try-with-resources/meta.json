@@ -1,0 +1,14 @@
+{
+  "title": "Try-with-Resources",
+  "description": "Try-with-Resources code example for exception handling.",
+  "tags": [
+    "exception",
+    "handling",
+    "try",
+    "resources"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

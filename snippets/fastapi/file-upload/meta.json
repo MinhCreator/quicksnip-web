@@ -1,0 +1,13 @@
+{
+  "title": "File Upload",
+  "description": "File Upload code example for file upload.",
+  "tags": [
+    "fastapi",
+    "file",
+    "upload"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

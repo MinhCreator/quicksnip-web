@@ -1,0 +1,14 @@
+{
+  "title": "React Portal",
+  "description": "React Portal code example for react portal.",
+  "tags": [
+    "react",
+    "portal"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react-dom"
+  ]
+}

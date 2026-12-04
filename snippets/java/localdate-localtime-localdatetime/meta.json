@@ -1,0 +1,15 @@
+{
+  "title": "LocalDate, LocalTime, LocalDateTime",
+  "description": "LocalDate, LocalTime, LocalDateTime code example for date & time.",
+  "tags": [
+    "date",
+    "time",
+    "localdate",
+    "localtime",
+    "localdatetime"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

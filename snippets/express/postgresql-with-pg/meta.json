@@ -1,0 +1,17 @@
+{
+  "title": "PostgreSQL with pg",
+  "description": "PostgreSQL with pg code example for database integration.",
+  "tags": [
+    "express",
+    "database",
+    "integration",
+    "postgresql",
+    "pg"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "pg"
+  ]
+}

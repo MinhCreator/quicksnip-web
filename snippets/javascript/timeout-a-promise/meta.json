@@ -1,0 +1,13 @@
+{
+  "title": "Timeout a promise",
+  "description": "Timeout a promise code example for async / promise patterns.",
+  "tags": [
+    "async",
+    "promise",
+    "timeout"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

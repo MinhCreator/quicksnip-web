@@ -1,0 +1,12 @@
+{
+  "title": "AsyncQueue",
+  "description": "AsyncQueue code example for async patterns.",
+  "tags": [
+    "async",
+    "asyncqueue"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

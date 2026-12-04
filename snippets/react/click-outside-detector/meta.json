@@ -1,0 +1,16 @@
+{
+  "title": "Click outside detector",
+  "description": "Click outside detector code example for click outside detector.",
+  "tags": [
+    "react",
+    "click",
+    "outside",
+    "detector"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

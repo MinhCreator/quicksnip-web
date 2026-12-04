@@ -1,0 +1,14 @@
+{
+  "title": "Private fields",
+  "description": "Private fields code example for classes & prototypes.",
+  "tags": [
+    "classes",
+    "prototypes",
+    "private",
+    "fields"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

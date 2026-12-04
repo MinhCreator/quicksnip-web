@@ -1,0 +1,14 @@
+{
+  "title": "Side effects và useEffect",
+  "description": "Nên chú ý khi xử lý các promise với các cú pháp async/await ngắn gọn yêu cầu phải tạo thêm function riêng biệt (Vì effect callback function không thể async.)",
+  "tags": [
+    "react",
+    "side",
+    "effects",
+    "useeffect"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

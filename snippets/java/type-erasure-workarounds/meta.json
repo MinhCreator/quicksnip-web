@@ -1,0 +1,14 @@
+{
+  "title": "Type Erasure Workarounds",
+  "description": "Type Erasure Workarounds code example for generics.",
+  "tags": [
+    "generics",
+    "type",
+    "erasure",
+    "workarounds"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

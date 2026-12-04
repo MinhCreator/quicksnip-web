@@ -1,0 +1,15 @@
+{
+  "title": "Min / max length",
+  "description": "Min / max length code example for validation utilities.",
+  "tags": [
+    "validation",
+    "utilities",
+    "min",
+    "max",
+    "length"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

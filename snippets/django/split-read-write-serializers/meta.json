@@ -1,0 +1,16 @@
+{
+  "title": "Split Read/Write Serializers",
+  "description": "Split Read/Write Serializers code example for drf serializers.",
+  "tags": [
+    "django",
+    "drf",
+    "serializers",
+    "split",
+    "read",
+    "write"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Mixin pattern",
+  "description": "Mixin pattern code example for classes & prototypes.",
+  "tags": [
+    "classes",
+    "prototypes",
+    "mixin"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

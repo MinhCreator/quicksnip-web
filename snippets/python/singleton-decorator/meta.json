@@ -1,0 +1,13 @@
+{
+  "title": "Singleton Decorator",
+  "description": "Singleton Decorator code example for performance patterns.",
+  "tags": [
+    "performance",
+    "singleton",
+    "decorator"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

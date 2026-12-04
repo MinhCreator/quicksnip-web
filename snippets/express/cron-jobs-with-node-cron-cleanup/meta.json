@@ -1,0 +1,17 @@
+{
+  "title": "Cron Jobs with node-cron — Cleanup",
+  "description": "Cron Jobs with node-cron — Cleanup code example for cron jobs with node-cron.",
+  "tags": [
+    "express",
+    "cron",
+    "jobs",
+    "node",
+    "cleanup"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "node-cron"
+  ]
+}

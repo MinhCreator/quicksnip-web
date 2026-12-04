@@ -1,0 +1,13 @@
+{
+  "title": "List",
+  "description": "List code example for collections & streams.",
+  "tags": [
+    "collections",
+    "streams",
+    "list"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

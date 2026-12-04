@@ -1,0 +1,16 @@
+{
+  "title": "useState cũng cho chúng ta chức năng 'setter' để update các state mà nó tạo",
+  "description": "useState cũng cho chúng ta chức năng 'setter' để update các state mà nó tạo:",
+  "tags": [
+    "react",
+    "state",
+    "usestate",
+    "ng",
+    "cho",
+    "ch"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Background Tasks",
+  "description": "Background Tasks code example for background tasks.",
+  "tags": [
+    "fastapi",
+    "background",
+    "tasks"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

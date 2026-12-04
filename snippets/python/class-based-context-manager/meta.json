@@ -1,0 +1,15 @@
+{
+  "title": "Class-Based Context Manager",
+  "description": "Class-Based Context Manager code example for context managers.",
+  "tags": [
+    "context",
+    "managers",
+    "class",
+    "based",
+    "manager"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Opaque type using class",
+  "description": "Opaque type using class code example for nominal typing patterns.",
+  "tags": [
+    "nominal",
+    "typing",
+    "opaque",
+    "type",
+    "class"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Literal and Never",
+  "description": "Literal and Never code example for type hints.",
+  "tags": [
+    "type",
+    "hints",
+    "literal",
+    "never"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

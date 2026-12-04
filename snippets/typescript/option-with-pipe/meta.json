@@ -1,0 +1,14 @@
+{
+  "title": "Option with pipe",
+  "description": "Option with pipe code example for option / maybe type.",
+  "tags": [
+    "option",
+    "maybe",
+    "type",
+    "pipe"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

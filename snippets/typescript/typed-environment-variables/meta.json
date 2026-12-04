@@ -1,0 +1,14 @@
+{
+  "title": "Typed environment variables",
+  "description": "Typed environment variables code example for configuration & environment.",
+  "tags": [
+    "configuration",
+    "environment",
+    "typed",
+    "variables"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

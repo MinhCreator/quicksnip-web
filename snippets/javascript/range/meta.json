@@ -1,0 +1,13 @@
+{
+  "title": "Range",
+  "description": "Range code example for array utilities.",
+  "tags": [
+    "array",
+    "utilities",
+    "range"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

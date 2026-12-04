@@ -1,0 +1,14 @@
+{
+  "title": "Index signatures",
+  "description": "Index signatures code example for basic types & interfaces.",
+  "tags": [
+    "types",
+    "interfaces",
+    "index",
+    "signatures"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

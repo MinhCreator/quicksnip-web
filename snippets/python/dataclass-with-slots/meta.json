@@ -1,0 +1,13 @@
+{
+  "title": "Dataclass with Slots",
+  "description": "Dataclass with Slots code example for dataclasses.",
+  "tags": [
+    "dataclasses",
+    "dataclass",
+    "slots"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

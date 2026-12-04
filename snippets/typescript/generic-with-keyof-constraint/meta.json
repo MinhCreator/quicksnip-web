@@ -1,0 +1,14 @@
+{
+  "title": "Generic with keyof constraint",
+  "description": "Generic with keyof constraint code example for generics.",
+  "tags": [
+    "generics",
+    "generic",
+    "keyof",
+    "constraint"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

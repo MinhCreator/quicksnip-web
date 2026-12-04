@@ -1,0 +1,14 @@
+{
+  "title": "Async Generator",
+  "description": "Async Generator code example for generators and iterators.",
+  "tags": [
+    "generators",
+    "iterators",
+    "async",
+    "generator"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

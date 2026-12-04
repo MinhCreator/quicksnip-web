@@ -1,0 +1,16 @@
+{
+  "title": "Base ViewSet with Common Behavior",
+  "description": "Base ViewSet with Common Behavior code example for viewsets and routers.",
+  "tags": [
+    "django",
+    "viewsets",
+    "routers",
+    "base",
+    "viewset",
+    "common"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Reverse string",
+  "description": "Reverse string code example for string utilities.",
+  "tags": [
+    "string",
+    "utilities",
+    "reverse"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

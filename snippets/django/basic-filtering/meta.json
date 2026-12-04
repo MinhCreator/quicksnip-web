@@ -1,0 +1,12 @@
+{
+  "title": "Basic Filtering",
+  "description": "Basic Filtering code example for filtering.",
+  "tags": [
+    "django",
+    "filtering"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

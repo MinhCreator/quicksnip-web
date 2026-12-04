@@ -1,0 +1,15 @@
+{
+  "title": "Typed fetch wrapper",
+  "description": "Typed fetch wrapper code example for api client patterns.",
+  "tags": [
+    "api",
+    "client",
+    "typed",
+    "fetch",
+    "wrapper"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

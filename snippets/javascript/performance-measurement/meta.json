@@ -1,0 +1,14 @@
+{
+  "title": "Performance measurement",
+  "description": "Performance measurement code example for logging & debugging.",
+  "tags": [
+    "logging",
+    "debugging",
+    "performance",
+    "measurement"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

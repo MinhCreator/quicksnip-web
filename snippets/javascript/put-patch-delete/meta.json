@@ -1,0 +1,16 @@
+{
+  "title": "PUT / PATCH / DELETE",
+  "description": "PUT / PATCH / DELETE code example for fetch api & http.",
+  "tags": [
+    "fetch",
+    "api",
+    "http",
+    "put",
+    "patch",
+    "delete"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

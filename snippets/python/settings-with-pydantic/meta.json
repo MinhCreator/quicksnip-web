@@ -1,0 +1,14 @@
+{
+  "title": "Settings with Pydantic",
+  "description": "Settings with Pydantic code example for pydantic v2 models.",
+  "tags": [
+    "pydantic",
+    "v2",
+    "models",
+    "settings"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

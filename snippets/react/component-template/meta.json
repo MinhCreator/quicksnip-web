@@ -1,0 +1,15 @@
+{
+  "title": "Component template",
+  "description": "Component template code example for component template.",
+  "tags": [
+    "react",
+    "component",
+    "template"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

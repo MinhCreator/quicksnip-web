@@ -1,0 +1,14 @@
+{
+  "title": "Pattern matching for catch",
+  "description": "Pattern matching for catch code example for exception handling.",
+  "tags": [
+    "exception",
+    "handling",
+    "matching",
+    "catch"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

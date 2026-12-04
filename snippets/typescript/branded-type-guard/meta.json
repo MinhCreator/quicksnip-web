@@ -1,0 +1,14 @@
+{
+  "title": "Branded type guard",
+  "description": "Branded type guard code example for branded types.",
+  "tags": [
+    "branded",
+    "types",
+    "type",
+    "guard"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

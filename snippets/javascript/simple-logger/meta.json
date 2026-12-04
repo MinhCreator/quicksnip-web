@@ -1,0 +1,14 @@
+{
+  "title": "Simple logger",
+  "description": "Simple logger code example for logging & debugging.",
+  "tags": [
+    "logging",
+    "debugging",
+    "simple",
+    "logger"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

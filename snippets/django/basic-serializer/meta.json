@@ -1,0 +1,14 @@
+{
+  "title": "Basic Serializer",
+  "description": "Basic Serializer code example for drf serializers.",
+  "tags": [
+    "django",
+    "drf",
+    "serializers",
+    "serializer"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Component và Prop của React",
+  "description": "Chúng ta có thể dùng children prop khi muốn chuyển element/component như là props đến các component khác:",
+  "tags": [
+    "react",
+    "component",
+    "prop"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

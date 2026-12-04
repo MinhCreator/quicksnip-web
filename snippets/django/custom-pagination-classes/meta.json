@@ -1,0 +1,14 @@
+{
+  "title": "Custom Pagination Classes",
+  "description": "Custom Pagination Classes code example for pagination.",
+  "tags": [
+    "django",
+    "pagination",
+    "custom",
+    "classes"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

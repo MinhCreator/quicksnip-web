@@ -1,0 +1,14 @@
+{
+  "title": "Error UI",
+  "description": "Error UI code example for loading & error ui.",
+  "tags": [
+    "nextjs",
+    "loading",
+    "error",
+    "ui"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

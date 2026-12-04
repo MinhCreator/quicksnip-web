@@ -1,0 +1,14 @@
+{
+  "title": "Nested Models",
+  "description": "Nested Models code example for pydantic v2 models.",
+  "tags": [
+    "pydantic",
+    "v2",
+    "models",
+    "nested"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

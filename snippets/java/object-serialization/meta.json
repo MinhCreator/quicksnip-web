@@ -1,0 +1,13 @@
+{
+  "title": "Object Serialization",
+  "description": "Object Serialization code example for file i/o.",
+  "tags": [
+    "file",
+    "object",
+    "serialization"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

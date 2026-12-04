@@ -1,0 +1,18 @@
+{
+  "title": "Server-Sent Events (SSE) Route Handler — Route",
+  "description": "Server-Sent Events (SSE) Route Handler — Route code example for server-sent events (sse) route handler.",
+  "tags": [
+    "nextjs",
+    "server",
+    "sent",
+    "events",
+    "sse",
+    "route"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "next"
+  ]
+}

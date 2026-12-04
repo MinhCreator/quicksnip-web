@@ -1,0 +1,15 @@
+{
+  "title": "Authentication Middleware",
+  "description": "Authentication Middleware code example for middleware patterns.",
+  "tags": [
+    "express",
+    "middleware",
+    "authentication"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "jsonwebtoken"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Context Provider with Reducer",
+  "description": "Context Provider with Reducer code example for usecontext + usereducer.",
+  "tags": [
+    "react",
+    "usecontext",
+    "usereducer",
+    "context",
+    "provider",
+    "reducer"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

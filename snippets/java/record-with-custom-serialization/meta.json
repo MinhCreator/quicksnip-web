@@ -1,0 +1,14 @@
+{
+  "title": "Record with Custom Serialization",
+  "description": "Record with Custom Serialization code example for records.",
+  "tags": [
+    "records",
+    "record",
+    "custom",
+    "serialization"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

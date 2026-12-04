@@ -1,0 +1,14 @@
+{
+  "title": "Stream API",
+  "description": "Stream API code example for collections & streams.",
+  "tags": [
+    "collections",
+    "streams",
+    "stream",
+    "api"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

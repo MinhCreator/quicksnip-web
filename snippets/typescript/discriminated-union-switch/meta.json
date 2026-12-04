@@ -1,0 +1,16 @@
+{
+  "title": "Discriminated union switch",
+  "description": "Discriminated union switch code example for type guards & narrowing.",
+  "tags": [
+    "type",
+    "guards",
+    "narrowing",
+    "discriminated",
+    "union",
+    "switch"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,18 @@
+{
+  "title": "File Upload with Multer",
+  "description": "File Upload with Multer code example for file upload with multer.",
+  "tags": [
+    "express",
+    "file",
+    "upload",
+    "multer"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "multer",
+    "path",
+    "uuid"
+  ]
+}

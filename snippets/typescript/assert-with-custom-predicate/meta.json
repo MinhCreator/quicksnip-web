@@ -1,0 +1,15 @@
+{
+  "title": "Assert with custom predicate",
+  "description": "Assert with custom predicate code example for assertion functions.",
+  "tags": [
+    "assertion",
+    "functions",
+    "assert",
+    "custom",
+    "predicate"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

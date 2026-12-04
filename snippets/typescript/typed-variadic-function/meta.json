@@ -1,0 +1,15 @@
+{
+  "title": "Typed variadic function",
+  "description": "Typed variadic function code example for functions & overloads.",
+  "tags": [
+    "functions",
+    "overloads",
+    "typed",
+    "variadic",
+    "function"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

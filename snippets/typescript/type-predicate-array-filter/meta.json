@@ -1,0 +1,16 @@
+{
+  "title": "Type predicate array filter",
+  "description": "Type predicate array filter code example for type guards & narrowing.",
+  "tags": [
+    "type",
+    "guards",
+    "narrowing",
+    "predicate",
+    "array",
+    "filter"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

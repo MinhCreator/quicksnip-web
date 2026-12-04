@@ -1,0 +1,14 @@
+{
+  "title": "Truncate decimal",
+  "description": "Truncate decimal code example for number utilities.",
+  "tags": [
+    "number",
+    "utilities",
+    "truncate",
+    "decimal"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

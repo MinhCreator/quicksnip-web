@@ -1,0 +1,16 @@
+{
+  "title": "Enum as union type",
+  "description": "Enum as union type code example for enums & const enums.",
+  "tags": [
+    "enums",
+    "const",
+    "enum",
+    "as",
+    "union",
+    "type"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

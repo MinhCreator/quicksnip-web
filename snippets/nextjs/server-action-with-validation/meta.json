@@ -1,0 +1,18 @@
+{
+  "title": "Server Action with Validation",
+  "description": "Server Action with Validation code example for server actions.",
+  "tags": [
+    "nextjs",
+    "server",
+    "actions",
+    "action",
+    "validation"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "zod",
+    "next"
+  ]
+}

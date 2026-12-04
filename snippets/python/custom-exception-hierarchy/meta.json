@@ -1,0 +1,15 @@
+{
+  "title": "Custom Exception Hierarchy",
+  "description": "Custom Exception Hierarchy code example for error handling.",
+  "tags": [
+    "error",
+    "handling",
+    "custom",
+    "exception",
+    "hierarchy"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

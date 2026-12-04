@@ -1,0 +1,15 @@
+{
+  "title": "Modal Component",
+  "description": "Modal Component code example for modal component.",
+  "tags": [
+    "react",
+    "modal",
+    "component"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

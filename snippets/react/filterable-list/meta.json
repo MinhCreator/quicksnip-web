@@ -1,0 +1,16 @@
+{
+  "title": "Filterable List",
+  "description": "Filterable List code example for list rendering.",
+  "tags": [
+    "react",
+    "list",
+    "rendering",
+    "filterable"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

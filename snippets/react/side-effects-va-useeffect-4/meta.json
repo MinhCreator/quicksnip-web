@@ -1,0 +1,14 @@
+{
+  "title": "Side effects và useEffect",
+  "description": "useEffect cho phép chúng ta unsubscribe những effect nhất định bằng cách trả lại function vào lúc cuối:",
+  "tags": [
+    "react",
+    "side",
+    "effects",
+    "useeffect"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

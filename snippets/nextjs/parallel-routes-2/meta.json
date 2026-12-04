@@ -1,0 +1,13 @@
+{
+  "title": "Parallel Routes",
+  "description": "Parallel Routes code example for parallel routes.",
+  "tags": [
+    "nextjs",
+    "parallel",
+    "routes"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

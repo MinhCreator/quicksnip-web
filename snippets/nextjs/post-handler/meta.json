@@ -1,0 +1,17 @@
+{
+  "title": "POST Handler",
+  "description": "POST Handler code example for route handlers.",
+  "tags": [
+    "nextjs",
+    "route",
+    "handlers",
+    "post",
+    "handler"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "next"
+  ]
+}

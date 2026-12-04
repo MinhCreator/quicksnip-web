@@ -1,0 +1,16 @@
+{
+  "title": "Testing — Page.Test",
+  "description": "Testing — Page.Test code example for testing.",
+  "tags": [
+    "nextjs",
+    "testing",
+    "page",
+    "test"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "@testing-library/react"
+  ]
+}

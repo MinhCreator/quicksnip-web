@@ -1,0 +1,16 @@
+{
+  "title": "Basic Client Component",
+  "description": "Basic Client Component code example for client components.",
+  "tags": [
+    "nextjs",
+    "client",
+    "components",
+    "component"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

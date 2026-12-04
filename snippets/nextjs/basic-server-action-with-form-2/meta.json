@@ -1,0 +1,15 @@
+{
+  "title": "Basic Server Action with Form",
+  "description": "Basic Server Action with Form code example for server actions.",
+  "tags": [
+    "nextjs",
+    "server",
+    "actions",
+    "action",
+    "form"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

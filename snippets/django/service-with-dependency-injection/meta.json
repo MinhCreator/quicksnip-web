@@ -1,0 +1,15 @@
+{
+  "title": "Service with Dependency Injection",
+  "description": "Service with Dependency Injection code example for service layer.",
+  "tags": [
+    "django",
+    "service",
+    "layer",
+    "dependency",
+    "injection"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

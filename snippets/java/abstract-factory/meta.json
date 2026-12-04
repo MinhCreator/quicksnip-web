@@ -1,0 +1,13 @@
+{
+  "title": "Abstract Factory",
+  "description": "Abstract Factory code example for oop — factory pattern.",
+  "tags": [
+    "oop",
+    "factory",
+    "abstract"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

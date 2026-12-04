@@ -1,0 +1,15 @@
+{
+  "title": "WebSocket typed wrapper",
+  "description": "WebSocket typed wrapper code example for api client patterns.",
+  "tags": [
+    "api",
+    "client",
+    "websocket",
+    "typed",
+    "wrapper"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

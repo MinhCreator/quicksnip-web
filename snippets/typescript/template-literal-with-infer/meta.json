@@ -1,0 +1,14 @@
+{
+  "title": "Template literal with infer",
+  "description": "Template literal with infer code example for template literal types.",
+  "tags": [
+    "template",
+    "literal",
+    "types",
+    "infer"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

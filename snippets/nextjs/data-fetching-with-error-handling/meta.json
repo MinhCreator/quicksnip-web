@@ -1,0 +1,15 @@
+{
+  "title": "Data Fetching with Error Handling",
+  "description": "Data Fetching with Error Handling code example for data fetching patterns.",
+  "tags": [
+    "nextjs",
+    "data",
+    "fetching",
+    "error",
+    "handling"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

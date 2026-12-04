@@ -1,0 +1,14 @@
+{
+  "title": "Password strength",
+  "description": "Password strength code example for regular expressions.",
+  "tags": [
+    "regular",
+    "expressions",
+    "password",
+    "strength"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

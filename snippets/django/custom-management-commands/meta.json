@@ -1,0 +1,14 @@
+{
+  "title": "Custom Management Commands",
+  "description": "Custom Management Commands code example for custom management commands.",
+  "tags": [
+    "django",
+    "custom",
+    "management",
+    "commands"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

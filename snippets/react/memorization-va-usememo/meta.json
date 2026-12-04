@@ -1,0 +1,13 @@
+{
+  "title": "Memorization và useMemo",
+  "description": "useMemo khá tương tự với useCallback và để cải thiện hiệu năng. Thay vì dùng để callback, nó được dùng để lưu lại kết quả của hàm nào và những giá trị nào sẽ làm thay đổi kết quả đó.",
+  "tags": [
+    "react",
+    "memorization",
+    "usememo"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

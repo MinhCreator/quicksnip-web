@@ -1,0 +1,13 @@
+{
+  "title": "Reducers và useReducer",
+  "description": "Reducer là function khá đơn giản, được dùng để lấy state object trước đó và một action object và trả về một state object mới. Ví dụ:",
+  "tags": [
+    "react",
+    "reducers",
+    "usereducer"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

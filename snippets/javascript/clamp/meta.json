@@ -1,0 +1,13 @@
+{
+  "title": "Clamp",
+  "description": "Clamp code example for number utilities.",
+  "tags": [
+    "number",
+    "utilities",
+    "clamp"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

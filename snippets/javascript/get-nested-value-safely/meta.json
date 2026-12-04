@@ -1,0 +1,16 @@
+{
+  "title": "Get nested value safely",
+  "description": "Get nested value safely code example for object utilities.",
+  "tags": [
+    "object",
+    "utilities",
+    "get",
+    "nested",
+    "value",
+    "safely"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

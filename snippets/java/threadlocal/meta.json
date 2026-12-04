@@ -1,0 +1,13 @@
+{
+  "title": "ThreadLocal",
+  "description": "ThreadLocal code example for concurrency & threading.",
+  "tags": [
+    "concurrency",
+    "threading",
+    "threadlocal"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

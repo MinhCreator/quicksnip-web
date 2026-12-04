@@ -1,0 +1,16 @@
+{
+  "title": "Infinite Scroll with Client Fetching",
+  "description": "Infinite Scroll with Client Fetching code example for data fetching patterns.",
+  "tags": [
+    "nextjs",
+    "data",
+    "fetching",
+    "infinite",
+    "scroll",
+    "client"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

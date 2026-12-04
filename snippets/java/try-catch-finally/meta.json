@@ -1,0 +1,15 @@
+{
+  "title": "Try-Catch-Finally",
+  "description": "Try-Catch-Finally code example for exception handling.",
+  "tags": [
+    "exception",
+    "handling",
+    "try",
+    "catch",
+    "finally"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

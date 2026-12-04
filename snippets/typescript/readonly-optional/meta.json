@@ -1,0 +1,14 @@
+{
+  "title": "Readonly & Optional",
+  "description": "Readonly & Optional code example for basic types & interfaces.",
+  "tags": [
+    "types",
+    "interfaces",
+    "readonly",
+    "optional"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Basic Dataclass",
+  "description": "Basic Dataclass code example for dataclasses.",
+  "tags": [
+    "dataclasses",
+    "dataclass"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

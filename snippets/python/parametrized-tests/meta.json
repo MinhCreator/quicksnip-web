@@ -1,0 +1,14 @@
+{
+  "title": "Parametrized Tests",
+  "description": "Parametrized Tests code example for testing with pytest.",
+  "tags": [
+    "testing",
+    "pytest",
+    "parametrized",
+    "tests"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

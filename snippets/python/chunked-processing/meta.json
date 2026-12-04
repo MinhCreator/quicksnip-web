@@ -1,0 +1,13 @@
+{
+  "title": "Chunked Processing",
+  "description": "Chunked Processing code example for data processing patterns.",
+  "tags": [
+    "data",
+    "processing",
+    "chunked"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

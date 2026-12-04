@@ -1,0 +1,15 @@
+{
+  "title": "Trace object changes",
+  "description": "Trace object changes code example for logging & debugging.",
+  "tags": [
+    "logging",
+    "debugging",
+    "trace",
+    "object",
+    "changes"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

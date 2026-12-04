@@ -1,0 +1,18 @@
+{
+  "title": "Server Action Called from Client Event Handler",
+  "description": "Server Action Called from Client Event Handler code example for server actions.",
+  "tags": [
+    "nextjs",
+    "server",
+    "actions",
+    "action",
+    "called",
+    "client"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "next"
+  ]
+}

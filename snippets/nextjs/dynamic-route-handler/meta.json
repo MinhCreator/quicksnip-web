@@ -1,0 +1,17 @@
+{
+  "title": "Dynamic Route Handler",
+  "description": "Dynamic Route Handler code example for route handlers.",
+  "tags": [
+    "nextjs",
+    "route",
+    "handlers",
+    "dynamic",
+    "handler"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "next"
+  ]
+}

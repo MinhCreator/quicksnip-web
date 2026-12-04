@@ -1,0 +1,13 @@
+{
+  "title": "React VS Code Snippet Prefix Catalog",
+  "description": "A searchable reference of React, Redux, hook, and React Native snippet prefixes from popular VS Code extensions.",
+  "tags": [
+    "react",
+    "prefix",
+    "catalog"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

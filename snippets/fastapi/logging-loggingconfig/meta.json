@@ -1,0 +1,13 @@
+{
+  "title": "Logging — Logging_Config",
+  "description": "Logging — Logging_Config code example for logging.",
+  "tags": [
+    "fastapi",
+    "logging",
+    "config"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

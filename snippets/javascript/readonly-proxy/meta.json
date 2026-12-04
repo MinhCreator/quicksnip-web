@@ -1,0 +1,13 @@
+{
+  "title": "Readonly proxy",
+  "description": "Readonly proxy code example for proxy & reflect.",
+  "tags": [
+    "proxy",
+    "reflect",
+    "readonly"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

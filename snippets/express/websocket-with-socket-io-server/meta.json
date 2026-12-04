@@ -1,0 +1,18 @@
+{
+  "title": "WebSocket with Socket.io — Server",
+  "description": "WebSocket with Socket.io — Server code example for websocket with socket.io.",
+  "tags": [
+    "express",
+    "websocket",
+    "socket",
+    "io",
+    "server"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "http",
+    "socket.io"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Basic useReducer",
+  "description": "Basic useReducer code example for usereducer.",
+  "tags": [
+    "react",
+    "usereducer"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

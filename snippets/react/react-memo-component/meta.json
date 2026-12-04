@@ -1,0 +1,17 @@
+{
+  "title": "React.memo Component",
+  "description": "React.memo Component code example for functional components.",
+  "tags": [
+    "react",
+    "functional",
+    "components",
+    "memo",
+    "component"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

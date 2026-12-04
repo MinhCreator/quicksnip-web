@@ -1,0 +1,15 @@
+{
+  "title": "Extract URLs from text",
+  "description": "Extract URLs from text code example for regular expressions.",
+  "tags": [
+    "regular",
+    "expressions",
+    "extract",
+    "urls",
+    "text"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

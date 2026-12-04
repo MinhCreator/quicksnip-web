@@ -1,0 +1,13 @@
+{
+  "title": "CompletableFuture",
+  "description": "CompletableFuture code example for concurrency & threading.",
+  "tags": [
+    "concurrency",
+    "threading",
+    "completablefuture"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

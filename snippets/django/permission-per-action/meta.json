@@ -1,0 +1,15 @@
+{
+  "title": "Permission per Action",
+  "description": "Permission per Action code example for permissions.",
+  "tags": [
+    "django",
+    "permissions",
+    "permission",
+    "per",
+    "action"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

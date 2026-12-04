@@ -1,0 +1,15 @@
+{
+  "title": "useEffect with Cleanup",
+  "description": "useEffect with Cleanup code example for useeffect patterns.",
+  "tags": [
+    "react",
+    "useeffect",
+    "cleanup"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}

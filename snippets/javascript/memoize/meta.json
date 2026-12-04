@@ -1,0 +1,13 @@
+{
+  "title": "Memoize",
+  "description": "Memoize code example for function utilities.",
+  "tags": [
+    "function",
+    "utilities",
+    "memoize"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": []
+}

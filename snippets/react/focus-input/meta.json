@@ -1,0 +1,16 @@
+{
+  "title": "Focus Input",
+  "description": "Focus Input code example for useref patterns.",
+  "tags": [
+    "react",
+    "useref",
+    "focus",
+    "input"
+  ],
+  "contributors": [
+    "minhcreator"
+  ],
+  "dependencies": [
+    "react"
+  ]
+}
